@@ -5,14 +5,22 @@ import { buildHandbookUrl, parseHandbookLocation, readLocation, writeLocation, t
 describe("generated handbook content", () => {
   it("matches the published entry count for every lesson", () => {
     expect(lessonIndex.map(({ entryCount }) => entryCount)).toEqual([
-      19, 33, 34, 19, 19, 19, 20, 20, 34, 20, 20, 20, 35, 20, 20, 33, 33, 20, 20, 35, 23, 20, 22,
+      19, 33, 34, 19, 19, 19, 20, 20, 34, 20, 20, 20, 35, 20, 20, 33, 33, 20, 20, 16, 35, 23, 20, 22,
     ]);
   });
 
   it("assigns a unique ID to every entry", () => {
     const ids = lessons.flatMap((lesson) => lesson.entries.map((entry) => entry.id));
-    expect(ids).toHaveLength(558);
+    expect(ids).toHaveLength(574);
     expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it("includes the sixteen Bài 27 entries and resolves them by ID", () => {
+    const lesson27 = lessons.find((lesson) => lesson.number === 27);
+    expect(lesson27?.titleEn).toBe("North Central Region");
+    expect(lesson27?.entries).toHaveLength(16);
+    expect(getEntry("l27-laterite")?.entry.term).toBe("Laterite");
+    expect(getEntry("l27-lagoon")?.entry.meaningVi).toBe("Đầm phá");
   });
 
   it("unwraps the escaped plural notation in Coordinates", () => {

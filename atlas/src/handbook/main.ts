@@ -5,6 +5,7 @@ import { mountShell } from "../shared/shell.js";
 import { mountTerrain } from "../shared/terrain.js";
 import { writeLocal } from "../shared/storage.js";
 import { createViewMotion } from "./motion.js";
+import { readDoneLessons, writeDoneLessons } from "./progress.js";
 import { bindViewDrag } from "./view-drag.js";
 import {
   adjacentLessonLocation,
@@ -44,6 +45,7 @@ let searchQuery = "";
 let searchLimit = SEARCH_PAGE_SIZE;
 let searchMatches: Array<{ lesson: Lesson; entry: Entry }> = [];
 let cardRevealed = false;
+const doneLessons = readDoneLessons();
 const motion = createViewMotion(stage);
 
 function savePosition(): void {
@@ -80,6 +82,7 @@ function updateLessonIndex(): void {
     } else {
       anchor.removeAttribute("aria-current");
     }
+    anchor.classList.toggle("lesson-index__link--done", doneLessons.has(lessonNumber));
   }
   const picker = lessonNav.querySelector<HTMLSelectElement>("[data-lesson-picker]");
   if (picker) picker.value = String(location.lessonNumber);
@@ -146,21 +149,43 @@ function commitLocation(
 
 function renderLessonHeading(lesson: Lesson): HTMLElement {
   const heading = el("header", "reader__lesson-head");
+  const text = el("div", "reader__lesson-head-text");
   const title = el("h1", "reader__lesson-title", `Bài ${lesson.number} · ${lesson.titleEn}${lesson.starred ? " ★" : ""}`);
   title.dataset.lessonTitle = "";
   const vietnamese = el("p", "reader__lesson-title-vi", lesson.titleVi);
   vietnamese.lang = "vi";
-  heading.append(title, vietnamese);
+  text.append(title, vietnamese);
+
+  const isDone = doneLessons.has(lesson.number);
+  const done = el("button", "lesson-done", isDone ? "Done" : "Mark as done");
+  done.classList.toggle("lesson-done--done", isDone);
+  done.type = "button";
+  done.dataset.lessonDone = String(lesson.number);
+  done.setAttribute("aria-pressed", String(isDone));
+  done.addEventListener("click", () => {
+    const nowDone = toggleLessonDone(lesson.number);
+    done.classList.toggle("lesson-done--done", nowDone);
+    done.textContent = nowDone ? "Done" : "Mark as done";
+    done.setAttribute("aria-pressed", String(nowDone));
+    updateLessonIndex();
+  });
+
+  heading.append(text, done);
   return heading;
 }
 
-function setActiveLeaf(leaf: HTMLElement, active: boolean): void {
-  leaf.classList.toggle("leaf--active", active);
-  if (active) leaf.setAttribute("aria-current", "page");
-  else leaf.removeAttribute("aria-current");
-  const tab = leaf.querySelector<HTMLElement>(".leaf__tab");
-  if (tab) tab.hidden = !active;
+function toggleLessonDone(lessonNumber: number): boolean {
+  if (doneLessons.has(lessonNumber)) doneLessons.delete(lessonNumber);
+  else doneLessons.add(lessonNumber);
+  writeDoneLessons(doneLessons);
+  return doneLessons.has(lessonNumber);
 }
+
+function setActiveLeaf(leaf: HTMLElement, active: boolean): void {
+    leaf.classList.toggle("leaf--active", active);
+    if (active) leaf.setAttribute("aria-current", "page");
+    else leaf.removeAttribute("aria-current");
+  }
 
 function selectLeaf(leaf: HTMLElement): void {
   const entryId = leaf.dataset.entryId;
@@ -209,10 +234,8 @@ function renderLeaf(lesson: Lesson, entry: Entry, pageNumber: number, active: bo
   translatedExample.lang = "vi";
   const folio = el("span", "leaf__folio", String(pageNumber));
   folio.setAttribute("aria-hidden", "true");
-  const tab = el("span", "leaf__tab", "Current");
-  tab.setAttribute("aria-hidden", "true");
 
-  leaf.append(term, meta, rule, definition, meaning, example, translatedExample, folio, tab);
+  leaf.append(term, meta, rule, definition, meaning, example, translatedExample, folio);
   setActiveLeaf(leaf, active);
   return leaf;
 }
@@ -257,14 +280,14 @@ function renderBook(lesson: Lesson): void {
   previous.type = "button";
   previous.dataset.previousSpread = "";
   previous.disabled = spreadData.startIndex === 0;
-  previous.addEventListener("click", () => commitLocation(moveBookSpread(location, -1, visibleLeaves), "replace", { focusSelector: "[data-previous-spread]" }));
+  previous.addEventListener("click", () => motion.turn(-1, () => commitLocation(moveBookSpread(location, -1, visibleLeaves), "replace", { focusSelector: "[data-previous-spread]" })));
   const range = firstPage === lastPage ? `Page ${firstPage}` : `Pages ${firstPage}–${lastPage}`;
   const position = el("span", "term-navigation__position", `${range} of ${lesson.entries.length}`);
   const next = el("button", "term-navigation__button", "Next");
   next.type = "button";
   next.dataset.nextSpread = "";
   next.disabled = spreadData.startIndex + visibleLeaves >= lesson.entries.length;
-  next.addEventListener("click", () => commitLocation(moveBookSpread(location, 1, visibleLeaves), "replace", { focusSelector: "[data-next-spread]" }));
+  next.addEventListener("click", () => motion.turn(1, () => commitLocation(moveBookSpread(location, 1, visibleLeaves), "replace", { focusSelector: "[data-next-spread]" })));
   nav.append(previous, position, next);
 
   stage.append(renderLessonHeading(lesson), spread, nav, renderLessonLinks(lesson.number));
@@ -312,13 +335,13 @@ function renderCard(lesson: Lesson, entry: Entry): void {
   previous.type = "button";
   previous.dataset.previousTerm = "";
   previous.disabled = index <= 0;
-  previous.addEventListener("click", () => commitLocation(moveTerm(location, -1), "replace", { focusSelector: "[data-previous-term]" }));
+  previous.addEventListener("click", () => motion.turn(-1, () => commitLocation(moveTerm(location, -1), "replace", { focusSelector: "[data-previous-term]" })));
   const position = el("span", "term-navigation__position", `${index + 1} of ${lesson.entries.length}`);
   const next = el("button", "term-navigation__button", "Next term");
   next.type = "button";
   next.dataset.nextTerm = "";
   next.disabled = index >= lesson.entries.length - 1;
-  next.addEventListener("click", () => commitLocation(moveTerm(location, 1), "replace", { focusSelector: "[data-next-term]" }));
+  next.addEventListener("click", () => motion.turn(1, () => commitLocation(moveTerm(location, 1), "replace", { focusSelector: "[data-next-term]" })));
   nav.append(previous, position, next);
 
   stage.append(renderLessonHeading(lesson), card, nav, renderLessonLinks(lesson.number));
@@ -452,10 +475,11 @@ stage.addEventListener("click", (event) => {
   const entry = found?.entry ?? lesson?.entries[0];
   if (!lesson || !entry) return;
   event.preventDefault();
-  commitLocation({ lessonNumber: lesson.number, entryId: entry.id, view: location.view }, "push", {
+  const direction: 1 | -1 = lesson.number >= location.lessonNumber ? 1 : -1;
+  motion.turn(direction, () => commitLocation({ lessonNumber: lesson.number, entryId: entry.id, view: location.view }, "push", {
     clearSearch: true,
     focusSelector: ACTIVE_WORD,
-  });
+  }));
 });
 
 lessonNav.addEventListener("click", (event) => {
@@ -467,7 +491,7 @@ lessonNav.addEventListener("click", (event) => {
   const firstEntry = lesson?.entries[0];
   if (!lesson || !firstEntry) return;
   event.preventDefault();
-  commitLocation({ lessonNumber: lesson.number, entryId: firstEntry.id, view: location.view }, "push", { clearSearch: true });
+  motion.turn(lesson.number >= location.lessonNumber ? 1 : -1, () => commitLocation({ lessonNumber: lesson.number, entryId: firstEntry.id, view: location.view }, "push", { clearSearch: true }));
 });
 
 lessonNav.addEventListener("change", (event) => {
@@ -476,17 +500,17 @@ lessonNav.addEventListener("change", (event) => {
   const lesson = getLesson(Number(target.value));
   const firstEntry = lesson?.entries[0];
   if (lesson && firstEntry) {
-    commitLocation({ lessonNumber: lesson.number, entryId: firstEntry.id, view: location.view }, "push", { clearSearch: true });
+    motion.turn(lesson.number >= location.lessonNumber ? 1 : -1, () => commitLocation({ lessonNumber: lesson.number, entryId: firstEntry.id, view: location.view }, "push", { clearSearch: true }));
   }
 });
 
 window.addEventListener("popstate", () => {
   cancelDrag();
   const focusWasInStage = stage.contains(document.activeElement);
-  commitLocation(fromHandbookLocation(readLocation()), "replace", {
+  motion.turn(1, () => commitLocation(fromHandbookLocation(readLocation()), "replace", {
     clearSearch: true,
     focusSelector: focusWasInStage ? ACTIVE_WORD : undefined,
-  });
+  }));
 });
 
 function updateLeafCount(width = stage.clientWidth): void {
@@ -520,5 +544,6 @@ window.addEventListener("resize", () => {
 });
 window.addEventListener("scroll", motion.cancel, { passive: true });
 window.matchMedia("(prefers-reduced-motion: reduce)").addEventListener("change", motion.cancel);
+
 
 reader.dataset.ready = "true";

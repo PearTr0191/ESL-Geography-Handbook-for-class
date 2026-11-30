@@ -1,165 +1,2605 @@
 {
-  "revision": 1,
+  "revision": 2,
   "questions": [
     {
       "id": "q01",
       "entryId": "l1-archipelago",
-      "question": "A map shows many small islands close together in the sea. What is this group called?",
-      "choices": ["Delta", "Tributary", "Archipelago", "Peninsula"],
-      "answer": 2,
-      "explanation": "An archipelago is a group of islands close together in the sea."
+      "question": "A group of many small islands close together in the sea is called what?",
+      "choices": [
+        "Archipelago",
+        "Peninsula",
+        "Gulf",
+        "Mainland"
+      ],
+      "answer": 0,
+      "explanation": "An archipelago is a group of many small islands close together in the sea."
     },
     {
       "id": "q02",
-      "entryId": "l7-census",
-      "question": "Which process officially counts the people living in a country and collects information about them?",
-      "choices": ["Census", "Population density", "Urbanization", "Migration"],
-      "answer": 0,
-      "explanation": "A census is an official count of a country's people and also collects information about them."
+      "entryId": "l1-territorial-waters",
+      "question": "How far from the baseline does a country's territorial waters reach?",
+      "choices": [
+        "24 nautical miles",
+        "12 nautical miles",
+        "200 nautical miles",
+        "3 nautical miles"
+      ],
+      "answer": 1,
+      "explanation": "Territorial waters extend up to 12 nautical miles from the baseline and belong to the country."
     },
     {
       "id": "q03",
-      "entryId": "l12-crop-rotation",
-      "question": "A farmer grows rice in one season and beans in the next on the same land. What is this planned practice called?",
-      "choices": ["Aquaculture", "Monoculture", "Deforestation", "Crop rotation"],
-      "answer": 3,
-      "explanation": "Crop rotation means growing different crops on the same land in a planned order from season to season."
+      "entryId": "l1-exclusive-economic-zone",
+      "question": "Up to how many nautical miles from the coast can a country claim an exclusive economic zone?",
+      "choices": [
+        "50 nautical miles",
+        "100 nautical miles",
+        "200 nautical miles",
+        "500 nautical miles"
+      ],
+      "answer": 2,
+      "explanation": "An exclusive economic zone reaches up to 200 nautical miles from the coast."
     },
     {
       "id": "q04",
-      "entryId": "l24-terraced-field",
-      "question": "A farmer grows rice on flat steps cut into a steep hillside. What is this kind of field called?",
-      "choices": ["Floodplain", "Terraced field", "Plateau", "River delta"],
-      "answer": 1,
-      "explanation": "A terraced field has flat steps cut into a hillside so crops can grow on steep land."
+      "entryId": "l1-baseline",
+      "question": "From which line does a country measure the width of its sea areas?",
+      "choices": [
+        "The coastline",
+        "The border gate",
+        "The time zone",
+        "The baseline"
+      ],
+      "answer": 3,
+      "explanation": "The width of a country's sea areas is measured from the baseline along the coast."
     },
     {
       "id": "q05",
-      "entryId": "l2-tributary",
-      "question": "The Da River flows into the Red River. What is the Da River in relation to the Red River?",
-      "choices": ["A distributary", "A tributary", "A canal", "An estuary"],
-      "answer": 1,
-      "explanation": "A tributary is a smaller river that flows into a larger river. The Da River is a tributary of the Red River."
+      "entryId": "l1-time-zone",
+      "question": "Vietnam lies in which time zone relative to Greenwich Mean Time?",
+      "choices": [
+        "Seven hours ahead",
+        "Five hours ahead",
+        "Nine hours ahead",
+        "Eleven hours ahead"
+      ],
+      "answer": 0,
+      "explanation": "Vietnam is in the seventh time zone, seven hours ahead of Greenwich Mean Time."
     },
     {
       "id": "q06",
-      "entryId": "l7-population-density",
-      "question": "Which measure gives the average number of people living in each square kilometre of an area?",
-      "choices": ["Total population", "Birth rate", "Urbanization", "Population density"],
-      "answer": 3,
-      "explanation": "Population density is the average number of people living in each square kilometre."
+      "entryId": "l1-nautical-mile",
+      "question": "One nautical mile is equal to how many metres?",
+      "choices": [
+        "1,000 metres",
+        "1,852 metres",
+        "2,500 metres",
+        "10,000 metres"
+      ],
+      "answer": 1,
+      "explanation": "A nautical mile is a unit of distance at sea equal to 1,852 metres."
     },
     {
       "id": "q07",
-      "entryId": "l13-aquaculture",
-      "question": "Fish and shrimp are raised in ponds and cages as a managed farm activity. What is this activity called?",
-      "choices": ["Aquaculture", "Crop rotation", "Deforestation", "Fishing"],
-      "answer": 0,
-      "explanation": "Aquaculture is the farming of fish, shrimp and other water animals or plants."
+      "entryId": "l1-peninsula",
+      "question": "A long piece of land almost surrounded by water but joined to a larger area is a what?",
+      "choices": [
+        "Gulf",
+        "Archipelago",
+        "Peninsula",
+        "Strait"
+      ],
+      "answer": 2,
+      "explanation": "A peninsula is a long piece of land almost surrounded by water but joined to a larger area of land."
     },
     {
       "id": "q08",
-      "entryId": "l25-dyke",
-      "question": "Which structure is a long wall beside a river or the sea that helps stop floodwater from covering nearby land?",
-      "choices": ["Terraced field", "Drip irrigation", "Dyke", "Coral reef"],
-      "answer": 2,
-      "explanation": "A dyke is a long wall of earth or stone built beside a river or the sea to stop flooding."
+      "entryId": "l1-continental-shelf",
+      "question": "Oil and gas are often found on a country's what?",
+      "choices": [
+        "Rain shadow",
+        "Coastal plain",
+        "Sand dune",
+        "Continental shelf"
+      ],
+      "answer": 3,
+      "explanation": "Oil and gas are found on the continental shelf, the gently sloping seabed around a continent."
     },
     {
       "id": "q09",
-      "entryId": "l2-windward",
-      "question": "A mountain slope faces the direction from which the wind blows. It is the ___ slope.",
-      "choices": ["Leeward", "Downwind", "Sheltered", "Windward"],
-      "answer": 3,
-      "explanation": "The windward slope faces the direction from which the wind blows."
+      "entryId": "l1-coordinates",
+      "question": "A set of numbers, usually latitude and longitude, that fix the exact position of a place is what?",
+      "choices": [
+        "Coordinates",
+        "Contour",
+        "Scale",
+        "Legend"
+      ],
+      "answer": 0,
+      "explanation": "Coordinates are a set of numbers, usually latitude and longitude, that show the exact position of a place."
     },
     {
       "id": "q10",
-      "entryId": "l8-underemployment",
-      "question": "Lan has a job but can find only a few hours of work each week, though she wants more. Which situation describes this?",
-      "choices": ["Unemployment", "Seasonal migration", "Underemployment", "Full employment"],
-      "answer": 2,
-      "explanation": "Underemployment includes working fewer hours than a person would like. Unemployment means being able and willing to work but unable to find a job."
+      "entryId": "l1-gulf",
+      "question": "A large area of sea partly enclosed by land, usually bigger than a bay, is a what?",
+      "choices": [
+        "Strait",
+        "Gulf",
+        "Peninsula",
+        "Cape"
+      ],
+      "answer": 1,
+      "explanation": "A gulf is a large area of sea partly enclosed by land, usually bigger than a bay."
     },
     {
       "id": "q11",
-      "entryId": "l18-customs",
-      "question": "At a national border, which government office checks goods leaving the country and may collect taxes on them?",
-      "choices": ["A post office", "Customs", "A census office", "A court"],
-      "answer": 1,
-      "explanation": "Customs checks goods entering or leaving a country at its borders and collects taxes on them."
+      "entryId": "l2-monsoon",
+      "question": "A wind that changes direction with the seasons and brings heavy summer rain is a what?",
+      "choices": [
+        "Trade wind",
+        "Foehn",
+        "Monsoon",
+        "Drizzle"
+      ],
+      "answer": 2,
+      "explanation": "A monsoon is a wind that changes direction with the seasons, bringing heavy rain in summer."
     },
     {
       "id": "q12",
-      "entryId": "l28-drip-irrigation",
-      "question": "Which water-saving method sends water slowly through small pipes directly to crop roots?",
-      "choices": ["Drip irrigation", "Flood irrigation", "Sprinkler irrigation", "Canal irrigation"],
-      "answer": 0,
-      "explanation": "Drip irrigation lets water fall slowly and directly onto crop roots through small pipes."
+      "entryId": "l2-tributary",
+      "question": "A small river that flows into a larger river is called a what?",
+      "choices": [
+        "Distributary",
+        "Canal",
+        "Estuary",
+        "Tributary"
+      ],
+      "answer": 3,
+      "explanation": "A tributary is a small river that flows into a larger river."
     },
     {
       "id": "q13",
-      "entryId": "l3-rain-shadow",
-      "question": "A valley lies on the side of a mountain away from the wind and receives little rain. What is this dry area called?",
-      "choices": ["Rain shadow", "Windward slope", "Floodplain", "Plateau"],
+      "entryId": "l2-windward",
+      "question": "The slope that faces the direction from which the wind blows is the what slope?",
+      "choices": [
+        "Windward",
+        "Leeward",
+        "Sheltered",
+        "Downwind"
+      ],
       "answer": 0,
-      "explanation": "A rain shadow is a dry area on the side of a mountain away from the wind, where little rain falls."
+      "explanation": "The windward slope faces the direction from which the wind blows."
     },
     {
       "id": "q14",
-      "entryId": "l9-commuter",
-      "question": "Minh travels regularly from home to his workplace and back again. What is Minh called?",
-      "choices": ["A migrant", "A commuter", "A tourist", "A courier"],
+      "entryId": "l2-rainfall",
+      "question": "What does the term rainfall measure?",
+      "choices": [
+        "The humidity of the air",
+        "The amount of rain that falls in a period",
+        "The speed of the wind",
+        "The height of the land"
+      ],
       "answer": 1,
-      "explanation": "A commuter travels regularly between home and a place of work or study."
+      "explanation": "Rainfall is the amount of rain that falls in a place during a certain period of time."
     },
     {
       "id": "q15",
-      "entryId": "l21-multimodal-transport",
-      "question": "A container travels by truck, then by barge and ship under one plan. Which term describes this movement?",
-      "choices": ["Road haulage", "Inland waterway transport", "Multimodal transport", "Air freight"],
+      "entryId": "l2-typhoon",
+      "question": "A very strong tropical storm with violent winds and heavy rain in the western Pacific is a what?",
+      "choices": [
+        "Tornado",
+        "Blizzard",
+        "Typhoon",
+        "Anticyclone"
+      ],
       "answer": 2,
-      "explanation": "Multimodal transport moves goods using two or more kinds of transport under one plan."
+      "explanation": "A typhoon is a very strong tropical storm with violent winds and heavy rain, found in the western Pacific."
     },
     {
       "id": "q16",
-      "entryId": "l31-saltwater-intrusion",
-      "question": "Sea water moves into a river and makes its fresh water salty. Which process is occurring?",
-      "choices": ["Desalination", "Erosion", "Irrigation", "Saltwater intrusion"],
+      "entryId": "l2-ecosystem",
+      "question": "All the living things in an area and the way they depend on each other and their environment form a what?",
+      "choices": [
+        "Desert",
+        "Peninsula",
+        "Delta",
+        "Ecosystem"
+      ],
       "answer": 3,
-      "explanation": "Saltwater intrusion is the movement of sea water into rivers, canals or underground water, making fresh water salty."
+      "explanation": "An ecosystem is all the living things in an area and the way they depend on each other and on their environment."
     },
     {
       "id": "q17",
-      "entryId": "l5-conservation",
-      "question": "A village limits tree cutting to protect its forest and natural resources from damage. What is this effort called?",
-      "choices": ["Exploitation", "Urbanization", "Deforestation", "Conservation"],
-      "answer": 3,
-      "explanation": "Conservation protects nature and natural resources so they are not damaged or wasted."
+      "entryId": "l2-erosion",
+      "question": "The slow wearing away of soil or rock by water, wind or ice is called what?",
+      "choices": [
+        "Erosion",
+        "Conservation",
+        "Leaching",
+        "Deposition"
+      ],
+      "answer": 0,
+      "explanation": "Erosion is the slow wearing away of soil or rock by water, wind or ice."
     },
     {
       "id": "q18",
-      "entryId": "l9-urban-sprawl",
-      "question": "A city spreads without control into the countryside around it. What is this pattern called?",
-      "choices": ["Urban sprawl", "Population density", "Commuter travel", "Census taking"],
-      "answer": 0,
-      "explanation": "Urban sprawl is the uncontrolled spread of a city into the surrounding countryside."
+      "entryId": "l2-evergreen",
+      "question": "A tree or plant that keeps its green leaves all year is described as what?",
+      "choices": [
+        "Deciduous",
+        "Evergreen",
+        "Alpine",
+        "Seasonal"
+      ],
+      "answer": 1,
+      "explanation": "An evergreen tree or plant keeps its green leaves all year."
     },
     {
       "id": "q19",
-      "entryId": "l22-trade-surplus",
-      "question": "A country exports goods worth $80 billion and imports goods worth $65 billion in the same period. What describes its trade balance?",
-      "choices": ["Trade deficit", "Balanced trade", "Trade surplus", "Exchange rate"],
+      "entryId": "l2-flash-flood",
+      "question": "A sudden, fast flood caused by very heavy rain, often in hilly areas, is a what?",
+      "choices": [
+        "Drought",
+        "Landslide",
+        "Flash flood",
+        "Cold spell"
+      ],
       "answer": 2,
-      "explanation": "A trade surplus occurs when a country sells more to other countries than it buys from them."
+      "explanation": "A flash flood is a sudden, fast flood caused by very heavy rain, often in hilly areas."
     },
     {
       "id": "q20",
-      "entryId": "l33-coral-reef",
-      "question": "Which marine feature is a shallow-sea ridge formed from coral skeletons and home to many sea creatures?",
-      "choices": ["Continental shelf", "Coral reef", "Ocean trench", "Estuary"],
+      "entryId": "l2-sediment",
+      "question": "Small pieces of earth, sand or stone carried by water and settled at the bottom are called what?",
+      "choices": [
+        "Humus",
+        "Lava",
+        "Brine",
+        "Sediment"
+      ],
+      "answer": 3,
+      "explanation": "Sediment is small pieces of earth, sand or stone that are carried by water and settle at the bottom."
+    },
+    {
+      "id": "q21",
+      "entryId": "l2-drought",
+      "question": "A long period with very little or no rain, when there is not enough water, is a what?",
+      "choices": [
+        "Drought",
+        "Flood",
+        "Drizzle",
+        "Cold spell"
+      ],
+      "answer": 0,
+      "explanation": "A drought is a long period with very little or no rain, when there is not enough water for people, animals and plants."
+    },
+    {
+      "id": "q22",
+      "entryId": "l2-savanna",
+      "question": "A flat, open area of grass with few trees, found in hot countries with a long dry season, is called what?",
+      "choices": [
+        "Rainforest",
+        "Savanna",
+        "Cloud forest",
+        "Tidal flat"
+      ],
       "answer": 1,
+      "explanation": "Savanna is a flat, open area of grass with few trees, found in hot countries with a long dry season."
+    },
+    {
+      "id": "q23",
+      "entryId": "l3-rain-shadow",
+      "question": "A dry area on the side of a mountain away from the wind, where little rain falls, is a what?",
+      "choices": [
+        "Windward slope",
+        "Floodplain",
+        "Rain shadow",
+        "Plateau"
+      ],
+      "answer": 2,
+      "explanation": "A rain shadow is a dry area on the side of a mountain away from the wind, where little rain falls."
+    },
+    {
+      "id": "q24",
+      "entryId": "l3-altitude",
+      "question": "What does the term altitude measure?",
+      "choices": [
+        "Latitude",
+        "Distance from the sea",
+        "Rainfall",
+        "Height above sea level"
+      ],
+      "answer": 3,
+      "explanation": "Altitude is the height of a place above sea level."
+    },
+    {
+      "id": "q25",
+      "entryId": "l3-leeward",
+      "question": "The side of a hill or building that is sheltered from the wind is the what side?",
+      "choices": [
+        "Leeward",
+        "Windward",
+        "Upwind",
+        "Wind-facing"
+      ],
+      "answer": 0,
+      "explanation": "The leeward side is the side of a hill or building that is sheltered from the wind."
+    },
+    {
+      "id": "q26",
+      "entryId": "l3-endemic",
+      "question": "A plant or animal found naturally only in one particular place is described as what?",
+      "choices": [
+        "Migratory",
+        "Endemic",
+        "Seasonal",
+        "Common"
+      ],
+      "answer": 1,
+      "explanation": "An endemic plant or animal is found naturally only in one particular place."
+    },
+    {
+      "id": "q27",
+      "entryId": "l3-foehn",
+      "question": "A hot, dry wind that blows down a mountain after losing its moisture on the other side is a what?",
+      "choices": [
+        "Monsoon",
+        "Trade wind",
+        "Foehn",
+        "Drizzle"
+      ],
+      "answer": 2,
+      "explanation": "A foehn is a hot, dry wind that blows down the side of a mountain after losing its moisture on the other side."
+    },
+    {
+      "id": "q28",
+      "entryId": "l3-natural-region",
+      "question": "A large area with its own typical relief, climate, soils, plants and animals is a what?",
+      "choices": [
+        "Time zone",
+        "Province",
+        "Municipality",
+        "Natural region"
+      ],
+      "answer": 3,
+      "explanation": "A natural region is a large area of a country with its own typical relief, climate, soils, plants and animals."
+    },
+    {
+      "id": "q29",
+      "entryId": "l3-cloud-forest",
+      "question": "A wet forest high on a mountain that is often covered in mist, with many mosses, is a what?",
+      "choices": [
+        "Cloud forest",
+        "Rainforest",
+        "Savanna",
+        "Mangrove"
+      ],
+      "answer": 0,
+      "explanation": "A cloud forest is a wet forest high on a mountain that is often covered in mist and cloud, with many mosses."
+    },
+    {
+      "id": "q30",
+      "entryId": "l3-temperature-range",
+      "question": "The difference between the highest and lowest temperatures in a place during a period is the what?",
+      "choices": [
+        "Altitude",
+        "Temperature range",
+        "Latitude",
+        "Humidity"
+      ],
+      "answer": 1,
+      "explanation": "The temperature range is the difference between the highest and lowest temperatures in a place during a given period."
+    },
+    {
+      "id": "q31",
+      "entryId": "l3-conifer",
+      "question": "A tree with thin, hard needle-like leaves that stay on the tree all year and that produces cones is a what?",
+      "choices": [
+        "Deciduous tree",
+        "Palm",
+        "Conifer",
+        "Bamboo"
+      ],
+      "answer": 2,
+      "explanation": "A conifer is a tree with thin, hard leaves like needles that stay on the tree all year and that produces cones."
+    },
+    {
+      "id": "q32",
+      "entryId": "l3-zenith",
+      "question": "The point in the sky directly above an observer is called the what?",
+      "choices": [
+        "Horizon",
+        "Equator",
+        "Meridian",
+        "Zenith"
+      ],
+      "answer": 3,
+      "explanation": "The zenith is the point in the sky directly above an observer."
+    },
+    {
+      "id": "q33",
+      "entryId": "l3-slope",
+      "question": "The side of a hill or mountain, or a surface that is higher at one end, is a what?",
+      "choices": [
+        "Slope",
+        "Ridge",
+        "Plain",
+        "Basin"
+      ],
+      "answer": 0,
+      "explanation": "A slope is the side of a hill or mountain, or a surface that is higher at one end than the other."
+    },
+    {
+      "id": "q34",
+      "entryId": "l5-conservation",
+      "question": "The protection of nature and natural resources so that they are not damaged or wasted is called what?",
+      "choices": [
+        "Exploitation",
+        "Conservation",
+        "Deforestation",
+        "Urbanization"
+      ],
+      "answer": 1,
+      "explanation": "Conservation is the protection of nature, wild species and natural resources so that they are not damaged or wasted."
+    },
+    {
+      "id": "q35",
+      "entryId": "l5-biodiversity",
+      "question": "The large variety of plants, animals and other living things found in one place is called what?",
+      "choices": [
+        "Monoculture",
+        "Desertification",
+        "Biodiversity",
+        "Salinity"
+      ],
+      "answer": 2,
+      "explanation": "Biodiversity is the large variety of plants, animals and other living things found in one place or in the whole world."
+    },
+    {
+      "id": "q36",
+      "entryId": "l5-renewable",
+      "question": "A resource that can be replaced or restored naturally over time is described as what?",
+      "choices": [
+        "Finite",
+        "Exhaustible",
+        "Non-renewable",
+        "Renewable"
+      ],
+      "answer": 3,
+      "explanation": "A renewable resource is able to be replaced or restored naturally over time, so it does not run out if used carefully."
+    },
+    {
+      "id": "q37",
+      "entryId": "l5-endangered",
+      "question": "A kind of animal or plant that may soon disappear because very few are left is described as what?",
+      "choices": [
+        "Endangered",
+        "Endemic",
+        "Migratory",
+        "Extinct"
+      ],
+      "answer": 0,
+      "explanation": "An endangered species may soon disappear because very few of them are left."
+    },
+    {
+      "id": "q38",
+      "entryId": "l5-habitat",
+      "question": "The natural place where a plant or an animal normally lives and grows is its what?",
+      "choices": [
+        "Territory",
+        "Habitat",
+        "Reserve",
+        "Ecosystem"
+      ],
+      "answer": 1,
+      "explanation": "A habitat is the natural place where a plant or an animal normally lives and grows."
+    },
+    {
+      "id": "q39",
+      "entryId": "l5-particulate-matter",
+      "question": "Extremely small pieces of solid or liquid floating in the air that can harm people are called what?",
+      "choices": [
+        "Sediment",
+        "Humus",
+        "Particulate matter",
+        "Vapour"
+      ],
+      "answer": 2,
+      "explanation": "Particulate matter is extremely small pieces of solid or liquid floating in the air that can harm people when breathed in."
+    },
+    {
+      "id": "q40",
+      "entryId": "l5-circular-economy",
+      "question": "An economic system that reuses, repairs and recycles materials so that very little is thrown away is a what?",
+      "choices": [
+        "Market economy",
+        "Informal sector",
+        "Subsistence farming",
+        "Circular economy"
+      ],
+      "answer": 3,
+      "explanation": "A circular economy tries to reuse, repair and recycle materials so that very little is thrown away."
+    },
+    {
+      "id": "q41",
+      "entryId": "l5-depletion",
+      "question": "The reduction of a supply because it is used up faster than it is replaced is called what?",
+      "choices": [
+        "Depletion",
+        "Recharge",
+        "Conservation",
+        "Regeneration"
+      ],
+      "answer": 0,
+      "explanation": "Depletion is the reduction of a supply of something because it is used up faster than it is replaced."
+    },
+    {
+      "id": "q42",
+      "entryId": "l7-census",
+      "question": "An official count of the people living in a country that also collects information about them is a what?",
+      "choices": [
+        "Referendum",
+        "Census",
+        "Register",
+        "Poll"
+      ],
+      "answer": 1,
+      "explanation": "A census is an official count of a country's people that also collects information about them."
+    },
+    {
+      "id": "q43",
+      "entryId": "l7-population-density",
+      "question": "The average number of people living in each square kilometre of an area is called what?",
+      "choices": [
+        "Birth rate",
+        "Life expectancy",
+        "Population density",
+        "Urbanization"
+      ],
+      "answer": 2,
+      "explanation": "Population density is the average number of people living in each square kilometre of an area."
+    },
+    {
+      "id": "q44",
+      "entryId": "l7-birth-rate",
+      "question": "The number of babies born in one year for every 1,000 people in a population is the what?",
+      "choices": [
+        "Mortality rate",
+        "Fertility rate",
+        "Sex ratio",
+        "Birth rate"
+      ],
+      "answer": 3,
+      "explanation": "The birth rate is the number of babies born in one year for every 1,000 people in a population."
+    },
+    {
+      "id": "q45",
+      "entryId": "l7-life-expectancy",
+      "question": "The number of years that a person in a particular country is likely to live is called what?",
+      "choices": [
+        "Life expectancy",
+        "Age structure",
+        "Literacy",
+        "Mortality rate"
+      ],
+      "answer": 0,
+      "explanation": "Life expectancy is the number of years that a person in a particular country is likely to live."
+    },
+    {
+      "id": "q46",
+      "entryId": "l7-ethnic-group",
+      "question": "A community of people who share the same origin, language, culture and traditions is an what?",
+      "choices": [
+        "Economic sector",
+        "Ethnic group",
+        "Age group",
+        "Household"
+      ],
+      "answer": 1,
+      "explanation": "An ethnic group is a community of people who share the same origin, language, culture and traditions."
+    },
+    {
+      "id": "q47",
+      "entryId": "l7-ageing-population",
+      "question": "A population in which older people make up a larger and larger share over time is called what?",
+      "choices": [
+        "Young population",
+        "Growing population",
+        "Ageing population",
+        "Declining population"
+      ],
+      "answer": 2,
+      "explanation": "An ageing population is one in which older people make up a larger and larger share of the total over time."
+    },
+    {
+      "id": "q48",
+      "entryId": "l7-demographic-dividend",
+      "question": "The economic benefit a country gets from having many working-age people and relatively few dependants is the what?",
+      "choices": [
+        "Population explosion",
+        "Natural increase",
+        "Replacement level",
+        "Demographic dividend"
+      ],
+      "answer": 3,
+      "explanation": "The demographic dividend is the economic benefit a country gets when it has many people of working age and relatively few children and old people to support."
+    },
+    {
+      "id": "q49",
+      "entryId": "l7-fertility-rate",
+      "question": "The average number of children that a woman is expected to have during her life is the what?",
+      "choices": [
+        "Fertility rate",
+        "Birth rate",
+        "Mortality rate",
+        "Sex ratio"
+      ],
+      "answer": 0,
+      "explanation": "The fertility rate is the average number of children that a woman is expected to have during her life."
+    },
+    {
+      "id": "q50",
+      "entryId": "l7-literacy",
+      "question": "The ability to read and write is called what?",
+      "choices": [
+        "Numeracy",
+        "Literacy",
+        "Qualification",
+        "Training"
+      ],
+      "answer": 1,
+      "explanation": "Literacy is the ability to read and write."
+    },
+    {
+      "id": "q51",
+      "entryId": "l8-underemployment",
+      "question": "A situation in which people work fewer hours than they would like, or do jobs below their skills, is called what?",
+      "choices": [
+        "Unemployment",
+        "A vacancy",
+        "Underemployment",
+        "Overtime"
+      ],
+      "answer": 2,
+      "explanation": "Underemployment is a situation in which people work fewer hours than they would like, or do jobs that do not use their skills."
+    },
+    {
+      "id": "q52",
+      "entryId": "l8-unemployment",
+      "question": "The situation in which people who are able and willing to work cannot find a job is called what?",
+      "choices": [
+        "Underemployment",
+        "Retirement",
+        "Promotion",
+        "Unemployment"
+      ],
+      "answer": 3,
+      "explanation": "Unemployment is the situation in which people who are able and willing to work cannot find a job."
+    },
+    {
+      "id": "q53",
+      "entryId": "l8-labour-force",
+      "question": "All the people in a country who are old enough to work and who either have a job or are looking for one form the what?",
+      "choices": [
+        "Labour force",
+        "Consumer group",
+        "Population",
+        "Elite"
+      ],
+      "answer": 0,
+      "explanation": "The labour force is all the people in a country who are old enough to work and who either have a job or are looking for one."
+    },
+    {
+      "id": "q54",
+      "entryId": "l8-migrant-worker",
+      "question": "A person who moves to another region or country in order to find work is called what?",
+      "choices": [
+        "Commuter",
+        "Migrant worker",
+        "Tourist",
+        "Retiree"
+      ],
+      "answer": 1,
+      "explanation": "A migrant worker is a person who moves to another region or country in order to find work."
+    },
+    {
+      "id": "q55",
+      "entryId": "l8-vocational-training",
+      "question": "Education that teaches the practical skills needed for a particular job or trade is called what?",
+      "choices": [
+        "Literacy",
+        "Primary schooling",
+        "Vocational training",
+        "Recreation"
+      ],
+      "answer": 2,
+      "explanation": "Vocational training is education that teaches the practical skills needed for a particular job or trade."
+    },
+    {
+      "id": "q56",
+      "entryId": "l8-informal-sector",
+      "question": "Work that is not officially registered or taxed, such as street selling, belongs to the what?",
+      "choices": [
+        "Public sector",
+        "Private sector",
+        "State sector",
+        "Informal sector"
+      ],
+      "answer": 3,
+      "explanation": "The informal sector is the part of the economy where work is not officially registered or taxed and often has no written contract."
+    },
+    {
+      "id": "q57",
+      "entryId": "l8-wage",
+      "question": "Money that a worker is paid for their work, usually by the hour, day or week, is a what?",
+      "choices": [
+        "Wage",
+        "Profit",
+        "Rent",
+        "Dividend"
+      ],
+      "answer": 0,
+      "explanation": "A wage is money that a worker is paid for their work, usually by the hour, day or week."
+    },
+    {
+      "id": "q58",
+      "entryId": "l8-labour-productivity",
+      "question": "The amount of goods or services that one worker produces in a certain period is called what?",
+      "choices": [
+        "Wages",
+        "Labour productivity",
+        "Employment",
+        "A vacancy"
+      ],
+      "answer": 1,
+      "explanation": "Labour productivity is the amount of goods or services that one worker produces in a certain period of time."
+    },
+    {
+      "id": "q59",
+      "entryId": "l9-commuter",
+      "question": "A person who travels regularly between their home and their place of work or study is called what?",
+      "choices": [
+        "Tourist",
+        "Migrant",
+        "Commuter",
+        "Courier"
+      ],
+      "answer": 2,
+      "explanation": "A commuter is a person who travels regularly between their home and their place of work or study."
+    },
+    {
+      "id": "q60",
+      "entryId": "l9-urban-sprawl",
+      "question": "The uncontrolled spread of a city into the countryside around it is called what?",
+      "choices": [
+        "Urban renewal",
+        "Urban planning",
+        "Conurbation",
+        "Urban sprawl"
+      ],
+      "answer": 3,
+      "explanation": "Urban sprawl is the uncontrolled spread of a city into the countryside around it."
+    },
+    {
+      "id": "q61",
+      "entryId": "l9-megacity",
+      "question": "A huge city with more than ten million inhabitants is called what?",
+      "choices": [
+        "Megacity",
+        "Town",
+        "Village",
+        "Conurbation"
+      ],
+      "answer": 0,
+      "explanation": "A megacity is a huge city with more than ten million inhabitants."
+    },
+    {
+      "id": "q62",
+      "entryId": "l9-conurbation",
+      "question": "A large urban area formed when several towns and cities have grown until they join together is a what?",
+      "choices": [
+        "Megacity",
+        "Conurbation",
+        "Slum",
+        "Suburb"
+      ],
+      "answer": 1,
+      "explanation": "A conurbation is a large urban area formed when several towns and cities have grown until they join together."
+    },
+    {
+      "id": "q63",
+      "entryId": "l9-slum",
+      "question": "A crowded, poor area of a city with bad housing and few basic services is a what?",
+      "choices": [
+        "Suburb",
+        "Estate",
+        "Slum",
+        "Resort"
+      ],
+      "answer": 2,
+      "explanation": "A slum is a crowded, poor area of a city with bad housing and few basic services."
+    },
+    {
+      "id": "q64",
+      "entryId": "l9-urbanization",
+      "question": "The process by which more and more people come to live in towns and cities is called what?",
+      "choices": [
+        "Degradation",
+        "Depletion",
+        "Resettlement",
+        "Urbanization"
+      ],
+      "answer": 3,
+      "explanation": "Urbanization is the process by which more and more people come to live in towns and cities, and these places grow larger."
+    },
+    {
+      "id": "q65",
+      "entryId": "l9-smart-city",
+      "question": "A city that uses digital technology and data to manage services like traffic, energy and security is a what?",
+      "choices": [
+        "Smart city",
+        "Garden city",
+        "Company town",
+        "Ghost town"
+      ],
+      "answer": 0,
+      "explanation": "A smart city uses digital technology, such as sensors and data, to manage services like traffic, energy and security."
+    },
+    {
+      "id": "q66",
+      "entryId": "l9-suburb",
+      "question": "An area on the edge of a city where many people live is a what?",
+      "choices": [
+        "Slum",
+        "Suburb",
+        "City centre",
+        "Outpost"
+      ],
+      "answer": 1,
+      "explanation": "A suburb is an area on the edge of a city where many people live."
+    },
+    {
+      "id": "q67",
+      "entryId": "l11-comparative-advantage",
+      "question": "The ability of a country to produce something at a lower cost than others, so that it is wise to specialise in it, is called what?",
+      "choices": [
+        "Absolute scarcity",
+        "A subsidy",
+        "Comparative advantage",
+        "A tariff"
+      ],
+      "answer": 2,
+      "explanation": "Comparative advantage is the ability of a country or region to produce something at a lower cost or with better results than others."
+    },
+    {
+      "id": "q68",
+      "entryId": "l11-gross-domestic-product",
+      "question": "The total value of all goods and services produced inside a country in one year is its what?",
+      "choices": [
+        "Trade balance",
+        "Disposable income",
+        "Turnover",
+        "Gross domestic product"
+      ],
+      "answer": 3,
+      "explanation": "Gross domestic product is the total value of all goods and services produced inside a country in one year."
+    },
+    {
+      "id": "q69",
+      "entryId": "l11-foreign-direct-investment",
+      "question": "Money that a company from one country puts into a business in another country in order to own or run it is called what?",
+      "choices": [
+        "Foreign direct investment",
+        "Foreign aid",
+        "A remittance",
+        "An import"
+      ],
+      "answer": 0,
+      "explanation": "Foreign direct investment is money that a company or person from one country puts into a business or factory in another country."
+    },
+    {
+      "id": "q70",
+      "entryId": "l11-sector",
+      "question": "One separate part of a country's economy, such as farming, manufacturing or banking, is a what?",
+      "choices": [
+        "Corridor",
+        "Sector",
+        "Cluster",
+        "Zone"
+      ],
+      "answer": 1,
+      "explanation": "A sector is one separate part of a country's economy, for example farming, manufacturing or banking."
+    },
+    {
+      "id": "q71",
+      "entryId": "l11-reform",
+      "question": "A change made to a system, law or institution in order to improve it is a what?",
+      "choices": [
+        "Subsidy",
+        "Quota",
+        "Reform",
+        "Tariff"
+      ],
+      "answer": 2,
+      "explanation": "A reform is a change made to a system, law or institution in order to improve it."
+    },
+    {
+      "id": "q72",
+      "entryId": "l11-liberalisation",
+      "question": "The act of removing or reducing government controls, especially on trade and business, is called what?",
+      "choices": [
+        "Nationalisation",
+        "Protectionism",
+        "Regulation",
+        "Liberalisation"
+      ],
+      "answer": 3,
+      "explanation": "Liberalisation is the act of removing or reducing government controls, especially on trade and business."
+    },
+    {
+      "id": "q73",
+      "entryId": "l11-private-sector",
+      "question": "The part of the economy run by individuals and companies rather than by the government is the what?",
+      "choices": [
+        "Private sector",
+        "Public sector",
+        "State sector",
+        "Informal sector"
+      ],
+      "answer": 0,
+      "explanation": "The private sector is the part of the economy run by individuals and companies rather than by the government."
+    },
+    {
+      "id": "q74",
+      "entryId": "l11-joint-venture",
+      "question": "A business project or company that two or more partners set up and run together, sharing costs and profits, is a what?",
+      "choices": [
+        "Subsidiary",
+        "Joint venture",
+        "Cooperative",
+        "Enterprise"
+      ],
+      "answer": 1,
+      "explanation": "A joint venture is a business project or company that two or more partners set up and run together, sharing the costs and profits."
+    },
+    {
+      "id": "q75",
+      "entryId": "l12-crop-rotation",
+      "question": "The practice of growing different crops on the same land in a planned order from season to season is called what?",
+      "choices": [
+        "Monoculture",
+        "Deforestation",
+        "Crop rotation",
+        "Overfishing"
+      ],
+      "answer": 2,
+      "explanation": "Crop rotation means growing different crops on the same land in a planned order from season to season, so that the soil stays healthy."
+    },
+    {
+      "id": "q76",
+      "entryId": "l12-cash-crop",
+      "question": "A crop that is grown mainly to be sold for money rather than to feed the farmer's own family is a what?",
+      "choices": [
+        "Staple crop",
+        "Fodder crop",
+        "Cover crop",
+        "Cash crop"
+      ],
+      "answer": 3,
+      "explanation": "A cash crop is a crop that is grown mainly to be sold for money rather than to feed the farmer's own family."
+    },
+    {
+      "id": "q77",
+      "entryId": "l12-irrigation",
+      "question": "The supply of water to land through pipes, canals or ditches so that crops can grow is called what?",
+      "choices": [
+        "Irrigation",
+        "Drainage",
+        "The harvest",
+        "Erosion"
+      ],
+      "answer": 0,
+      "explanation": "Irrigation is the supply of water to land through pipes, canals or ditches so that crops can grow."
+    },
+    {
+      "id": "q78",
+      "entryId": "l12-yield",
+      "question": "The amount of a crop produced on a certain area of land is called the what?",
+      "choices": [
+        "Herd",
+        "Yield",
+        "Breed",
+        "Pasture"
+      ],
+      "answer": 1,
+      "explanation": "Yield is the amount of a crop produced on a certain area of land."
+    },
+    {
+      "id": "q79",
+      "entryId": "l12-intensive",
+      "question": "Farming that uses a lot of work, money or technology on a small area of land to get high output is described as what?",
+      "choices": [
+        "Extensive",
+        "Subsistence",
+        "Intensive",
+        "Shifting"
+      ],
+      "answer": 2,
+      "explanation": "Intensive farming uses a lot of work, money or technology on a small area of land in order to get a high output."
+    },
+    {
+      "id": "q80",
+      "entryId": "l12-livestock",
+      "question": "Animals such as cows, pigs and chickens that are kept on farms for meat, milk, eggs or work are called what?",
+      "choices": [
+        "Crops",
+        "Cereal",
+        "Produce",
+        "Livestock"
+      ],
+      "answer": 3,
+      "explanation": "Livestock are animals such as cows, pigs and chickens that are kept on farms for meat, milk, eggs or work."
+    },
+    {
+      "id": "q81",
+      "entryId": "l12-organic",
+      "question": "Food produced without artificial chemicals such as man-made fertilisers or pesticides is described as what?",
+      "choices": [
+        "Organic",
+        "Hybrid",
+        "Intensive",
+        "Mechanised"
+      ],
+      "answer": 0,
+      "explanation": "Organic food is produced without artificial chemicals, such as man-made fertilisers or pesticides."
+    },
+    {
+      "id": "q82",
+      "entryId": "l12-mechanisation",
+      "question": "The use of machines to do work that was once done by people or animals is called what?",
+      "choices": [
+        "Irrigation",
+        "Mechanisation",
+        "Cultivation",
+        "The harvest"
+      ],
+      "answer": 1,
+      "explanation": "Mechanisation is the use of machines to do work that was once done by people or animals."
+    },
+    {
+      "id": "q83",
+      "entryId": "l12-paddy",
+      "question": "A flooded field in which rice is grown is called a what?",
+      "choices": [
+        "Orchard",
+        "Pasture",
+        "Paddy",
+        "Greenhouse"
+      ],
+      "answer": 2,
+      "explanation": "A paddy is a flooded field in which rice is grown, or the rice plant while it is still growing in the field."
+    },
+    {
+      "id": "q84",
+      "entryId": "l12-multiple-cropping",
+      "question": "Growing two or more crops on the same piece of land within one year is called what?",
+      "choices": [
+        "Monoculture",
+        "Crop rotation",
+        "Shifting cultivation",
+        "Multiple cropping"
+      ],
+      "answer": 3,
+      "explanation": "Multiple cropping is growing two or more crops on the same piece of land within one year."
+    },
+    {
+      "id": "q85",
+      "entryId": "l12-fertiliser",
+      "question": "A substance added to soil to give plants the nutrients they need to grow well is a what?",
+      "choices": [
+        "Fertiliser",
+        "Pesticide",
+        "Sediment",
+        "Humus"
+      ],
+      "answer": 0,
+      "explanation": "A fertiliser is a substance added to soil to give plants the nutrients they need to grow well."
+    },
+    {
+      "id": "q86",
+      "entryId": "l13-aquaculture",
+      "question": "The farming of fish, shrimp and other water animals or plants in ponds, cages or tanks is called what?",
+      "choices": [
+        "Agriculture",
+        "Aquaculture",
+        "Forestry",
+        "Mining"
+      ],
+      "answer": 1,
+      "explanation": "Aquaculture is the farming of fish, shrimp and other water animals or plants in ponds, cages or tanks."
+    },
+    {
+      "id": "q87",
+      "entryId": "l13-overfishing",
+      "question": "Catching so many fish that the number left is too small to breed and replace them is called what?",
+      "choices": [
+        "Aquaculture",
+        "Conservation",
+        "Overfishing",
+        "Afforestation"
+      ],
+      "answer": 2,
+      "explanation": "Overfishing is catching so many fish that the number left is too small to breed and replace them."
+    },
+    {
+      "id": "q88",
+      "entryId": "l13-mangrove",
+      "question": "A tropical tree that grows in salty mud along the coast, with roots that stand above the water, is a what?",
+      "choices": [
+        "Conifer",
+        "Rhododendron",
+        "Savanna",
+        "Mangrove"
+      ],
+      "answer": 3,
+      "explanation": "A mangrove is a tropical tree that grows in salty mud along the coast, with roots that stand above the water."
+    },
+    {
+      "id": "q89",
+      "entryId": "l13-afforestation",
+      "question": "The planting of trees on land where there was no forest before is called what?",
+      "choices": [
+        "Afforestation",
+        "Deforestation",
+        "Logging",
+        "Erosion"
+      ],
+      "answer": 0,
+      "explanation": "Afforestation is the planting of trees on land where there was no forest before, or where trees have been cleared."
+    },
+    {
+      "id": "q90",
+      "entryId": "l13-protection-forest",
+      "question": "Forest that is kept mainly to protect soil, water sources, the coast or the environment rather than to produce wood is called what?",
+      "choices": [
+        "Production forest",
+        "Protection forest",
+        "Plantation",
+        "Woodlot"
+      ],
+      "answer": 1,
+      "explanation": "A protection forest is forest kept mainly to protect soil, water sources, the coast or the environment rather than to produce wood."
+    },
+    {
+      "id": "q91",
+      "entryId": "l13-fishery",
+      "question": "The industry or business of catching, raising and selling fish and other water animals is called the what?",
+      "choices": [
+        "Forestry",
+        "Mining",
+        "Fishery",
+        "Quarrying"
+      ],
+      "answer": 2,
+      "explanation": "A fishery is the industry or business of catching, raising and selling fish and other water animals."
+    },
+    {
+      "id": "q92",
+      "entryId": "l13-watershed",
+      "question": "The area of land from which rainwater flows into a particular river is called its what?",
+      "choices": [
+        "Estuary",
+        "Delta",
+        "Floodplain",
+        "Watershed"
+      ],
+      "answer": 3,
+      "explanation": "A watershed is the area of land from which rainwater flows into a particular river."
+    },
+    {
+      "id": "q93",
+      "entryId": "l14-monoculture",
+      "question": "The farming of only one type of crop on a large area of land, year after year, is called what?",
+      "choices": [
+        "Monoculture",
+        "Multiple cropping",
+        "Crop rotation",
+        "Intercropping"
+      ],
+      "answer": 0,
+      "explanation": "Monoculture is the farming of only one type of crop on a large area of land, year after year."
+    },
+    {
+      "id": "q94",
+      "entryId": "l14-cooperative",
+      "question": "A business or farm group owned and run by its members, who share the work and the profits, is a what?",
+      "choices": [
+        "Corporation",
+        "Cooperative",
+        "Subsidiary",
+        "Monopoly"
+      ],
+      "answer": 1,
+      "explanation": "A cooperative is a business or farm group owned and run by its members, who share the work and the profits."
+    },
+    {
+      "id": "q95",
+      "entryId": "l14-contract-farming",
+      "question": "A system in which farmers agree in advance to grow a product for a company, which promises to buy it at an agreed price, is called what?",
+      "choices": [
+        "Subsistence farming",
+        "Shifting cultivation",
+        "Contract farming",
+        "Organic farming"
+      ],
+      "answer": 2,
+      "explanation": "Contract farming is a system in which farmers agree in advance to grow or raise a product for a company at an agreed price."
+    },
+    {
+      "id": "q96",
+      "entryId": "l14-economies-of-scale",
+      "question": "The lower cost per unit that a business enjoys when it produces more goods is called what?",
+      "choices": [
+        "Diminishing returns",
+        "Scarcity",
+        "Inflation",
+        "Economies of scale"
+      ],
+      "answer": 3,
+      "explanation": "Economies of scale are the lower cost per unit that a business enjoys when it produces more goods."
+    },
+    {
+      "id": "q97",
+      "entryId": "l14-specialisation",
+      "question": "The act of focusing on one particular product or activity so that you become very good at it is called what?",
+      "choices": [
+        "Specialisation",
+        "Diversification",
+        "Integration",
+        "Liberalisation"
+      ],
+      "answer": 0,
+      "explanation": "Specialisation is the act of focusing on one particular product or activity, so that you become very good at it."
+    },
+    {
+      "id": "q98",
+      "entryId": "l14-greenhouse",
+      "question": "A building made of glass or plastic in which plants are grown in controlled conditions is a what?",
+      "choices": [
+        "Cold store",
+        "Greenhouse",
+        "Barn",
+        "Silo"
+      ],
+      "answer": 1,
+      "explanation": "A greenhouse is a building made of glass or plastic in which plants are grown in controlled conditions."
+    },
+    {
+      "id": "q99",
+      "entryId": "l14-smallholder",
+      "question": "A farmer who owns or rents only a small piece of land is called a what?",
+      "choices": [
+        "Landowner",
+        "Agronomist",
+        "Smallholder",
+        "Herder"
+      ],
+      "answer": 2,
+      "explanation": "A smallholder is a farmer who owns or rents only a small piece of land."
+    },
+    {
+      "id": "q100",
+      "entryId": "l16-labour-intensive",
+      "question": "An activity that needs a lot of workers to do the work, rather than machines, is described as what?",
+      "choices": [
+        "Capital-intensive",
+        "High-tech",
+        "Automated",
+        "Labour-intensive"
+      ],
+      "answer": 3,
+      "explanation": "A labour-intensive activity needs a lot of workers to do the work, rather than machines."
+    },
+    {
+      "id": "q101",
+      "entryId": "l16-capital-intensive",
+      "question": "An industry that needs a large amount of money for machinery and equipment rather than many workers is described as what?",
+      "choices": [
+        "Capital-intensive",
+        "Labour-intensive",
+        "Cottage",
+        "Subsistence"
+      ],
+      "answer": 0,
+      "explanation": "A capital-intensive industry needs a large amount of money for machinery and equipment rather than many workers."
+    },
+    {
+      "id": "q102",
+      "entryId": "l16-manufacturing",
+      "question": "The process of making goods in large numbers, usually in factories using machines, is called what?",
+      "choices": [
+        "Mining",
+        "Manufacturing",
+        "Agriculture",
+        "Forestry"
+      ],
+      "answer": 1,
+      "explanation": "Manufacturing is the process of making goods in large numbers, usually in factories using machines."
+    },
+    {
+      "id": "q103",
+      "entryId": "l16-extractive-industry",
+      "question": "A branch of industry that takes natural resources such as coal, oil or minerals out of the ground or sea is called what?",
+      "choices": [
+        "Processing industry",
+        "Assembly",
+        "Extractive industry",
+        "A service"
+      ],
+      "answer": 2,
+      "explanation": "An extractive industry is a branch of industry that takes natural resources such as coal, oil or minerals out of the ground or sea."
+    },
+    {
+      "id": "q104",
+      "entryId": "l16-added-value",
+      "question": "The extra value that is created when raw materials are turned into a more useful or more expensive product is called what?",
+      "choices": [
+        "Turnover",
+        "A subsidy",
+        "A tariff",
+        "Added value"
+      ],
+      "answer": 3,
+      "explanation": "Added value is the extra value that is created when raw materials are turned into a more useful or more expensive product."
+    },
+    {
+      "id": "q105",
+      "entryId": "l16-industrialisation",
+      "question": "The process by which a country develops large-scale industry and its economy depends less on farming is called what?",
+      "choices": [
+        "Industrialisation",
+        "Mechanisation",
+        "Diversification",
+        "Specialisation"
+      ],
+      "answer": 0,
+      "explanation": "Industrialisation is the process by which a country develops large-scale industry and its economy depends less on farming."
+    },
+    {
+      "id": "q106",
+      "entryId": "l16-value-chain",
+      "question": "The full series of stages, from design to making and selling, through which a product gains value is called the what?",
+      "choices": [
+        "Market chain",
+        "Value chain",
+        "Distribution chain",
+        "Retail chain"
+      ],
+      "answer": 1,
+      "explanation": "The value chain is the full series of stages, from design to making and selling, through which a product gains value."
+    },
+    {
+      "id": "q107",
+      "entryId": "l17-electronics",
+      "question": "The industry that makes devices such as phones, computers and televisions is called what?",
+      "choices": [
+        "Textile",
+        "Cement",
+        "Electronics",
+        "Food processing"
+      ],
+      "answer": 2,
+      "explanation": "Electronics is the industry that makes devices such as phones, computers and televisions."
+    },
+    {
+      "id": "q108",
+      "entryId": "l17-crude-oil",
+      "question": "Oil in its natural state, taken from the ground before it is refined, is called what?",
+      "choices": [
+        "Petrol",
+        "Diesel",
+        "Lubricant",
+        "Crude oil"
+      ],
+      "answer": 3,
+      "explanation": "Crude oil is oil in its natural state, taken from the ground before it is refined."
+    },
+    {
+      "id": "q109",
+      "entryId": "l17-refinery",
+      "question": "A factory where crude oil is cleaned and separated into products such as petrol and diesel is a what?",
+      "choices": [
+        "Refinery",
+        "Power plant",
+        "Cement works",
+        "Steel mill"
+      ],
+      "answer": 0,
+      "explanation": "A refinery is a factory where crude oil is cleaned and separated into products such as petrol and diesel."
+    },
+    {
+      "id": "q110",
+      "entryId": "l17-coal",
+      "question": "A hard black rock that is dug from the ground and burnt to produce heat or electricity is what?",
+      "choices": [
+        "Iron ore",
+        "Coal",
+        "Bauxite",
+        "Limestone"
+      ],
+      "answer": 1,
+      "explanation": "Coal is a hard black rock that is dug from the ground and burnt to produce heat or electricity."
+    },
+    {
+      "id": "q111",
+      "entryId": "l17-textile",
+      "question": "Any cloth or material made by weaving or knitting is called a what?",
+      "choices": [
+        "Garment",
+        "Footwear",
+        "Textile",
+        "Beverage"
+      ],
+      "answer": 2,
+      "explanation": "A textile is any cloth or material made by weaving or knitting."
+    },
+    {
+      "id": "q112",
+      "entryId": "l17-garment",
+      "question": "A single piece of clothing is called a what?",
+      "choices": [
+        "Textile",
+        "Fabric",
+        "Yarn",
+        "Garment"
+      ],
+      "answer": 3,
+      "explanation": "A garment is a piece of clothing."
+    },
+    {
+      "id": "q113",
+      "entryId": "l17-fossil-fuel",
+      "question": "A fuel such as coal, oil or gas that formed underground from the remains of ancient plants and animals is a what?",
+      "choices": [
+        "Fossil fuel",
+        "Biofuel",
+        "Wind power",
+        "Hydropower"
+      ],
+      "answer": 0,
+      "explanation": "A fossil fuel is a fuel such as coal, oil or gas that formed underground from the remains of ancient plants and animals."
+    },
+    {
+      "id": "q114",
+      "entryId": "l17-renewable-energy",
+      "question": "Energy from sources that do not run out, such as the sun, wind and water, is called what?",
+      "choices": [
+        "Fossil fuel",
+        "Renewable energy",
+        "Thermal power",
+        "Coal"
+      ],
+      "answer": 1,
+      "explanation": "Renewable energy is energy from sources that do not run out, such as the sun, wind and water."
+    },
+    {
+      "id": "q115",
+      "entryId": "l17-assembly",
+      "question": "The process of putting together the separate parts of a product, such as a phone or a car, is called what?",
+      "choices": [
+        "Mining",
+        "Refining",
+        "Assembly",
+        "Spinning"
+      ],
+      "answer": 2,
+      "explanation": "Assembly is the process of putting together the separate parts of a product, such as a phone or a car."
+    },
+    {
+      "id": "q116",
+      "entryId": "l17-yarn",
+      "question": "Thread made of cotton, wool or man-made fibres, used for weaving or knitting, is called what?",
+      "choices": [
+        "Fabric",
+        "Garment",
+        "Textile",
+        "Yarn"
+      ],
+      "answer": 3,
+      "explanation": "Yarn is thread made of cotton, wool or man-made fibres, used for weaving or knitting."
+    },
+    {
+      "id": "q117",
+      "entryId": "l17-solar-power",
+      "question": "Electricity made using energy from the sun is called what?",
+      "choices": [
+        "Solar power",
+        "Wind power",
+        "Hydropower",
+        "Thermal power"
+      ],
+      "answer": 0,
+      "explanation": "Solar power is electricity made using energy from the sun."
+    },
+    {
+      "id": "q118",
+      "entryId": "l18-customs",
+      "question": "The government office at a border that checks goods entering or leaving a country and collects taxes on them is called what?",
+      "choices": [
+        "A census office",
+        "Customs",
+        "A post office",
+        "A court"
+      ],
+      "answer": 1,
+      "explanation": "Customs is the government office at a border that checks goods entering or leaving a country and collects taxes on them."
+    },
+    {
+      "id": "q119",
+      "entryId": "l18-industrial-park",
+      "question": "A planned area with shared roads, power and water where many factories are built close together is an what?",
+      "choices": [
+        "Nature reserve",
+        "Craft village",
+        "Industrial park",
+        "Seaport"
+      ],
+      "answer": 2,
+      "explanation": "An industrial park is a planned area with shared roads, power and water where many factories are built close together."
+    },
+    {
+      "id": "q120",
+      "entryId": "l18-export-processing-zone",
+      "question": "A special industrial area where factories make goods mainly for sale abroad and enjoy easier customs and tax rules is an what?",
+      "choices": [
+        "Biosphere reserve",
+        "Industrial cluster",
+        "High-tech zone",
+        "Export processing zone"
+      ],
+      "answer": 3,
+      "explanation": "An export processing zone is a special industrial area where factories make goods mainly for sale abroad and enjoy easier customs and tax rules."
+    },
+    {
+      "id": "q121",
+      "entryId": "l18-agglomeration",
+      "question": "A large group of businesses, buildings or people that have gathered together in one place is called what?",
+      "choices": [
+        "Agglomeration",
+        "Dispersal",
+        "Resettlement",
+        "Migration"
+      ],
+      "answer": 0,
+      "explanation": "An agglomeration is a large group of businesses, buildings or people that have gathered together in one place."
+    },
+    {
+      "id": "q122",
+      "entryId": "l18-supporting-industry",
+      "question": "Industry that makes parts, materials or tools needed by the main factories that produce finished goods is called what?",
+      "choices": [
+        "Extractive industry",
+        "Supporting industry",
+        "A service industry",
+        "A cottage industry"
+      ],
+      "answer": 1,
+      "explanation": "A supporting industry makes parts, materials or tools needed by the main factories that produce finished goods."
+    },
+    {
+      "id": "q123",
+      "entryId": "l18-tax-holiday",
+      "question": "A period when a company pays no tax or a lower tax, offered to attract investment, is called a what?",
+      "choices": [
+        "Subsidy",
+        "Tariff",
+        "Tax holiday",
+        "Quota"
+      ],
+      "answer": 2,
+      "explanation": "A tax holiday is a period when a company pays no tax or a lower tax, offered to attract investment."
+    },
+    {
+      "id": "q124",
+      "entryId": "l18-high-tech-zone",
+      "question": "An area that brings together research, training and the production of advanced technology products is a what?",
+      "choices": [
+        "Industrial cluster",
+        "Craft village",
+        "Export zone",
+        "High-tech zone"
+      ],
+      "answer": 3,
+      "explanation": "A high-tech zone is an area that brings together research, training and the production of advanced technology products."
+    },
+    {
+      "id": "q125",
+      "entryId": "l18-nucleus",
+      "question": "The central and most important part of something, around which other parts develop, is called the what?",
+      "choices": [
+        "Nucleus",
+        "Cluster",
+        "Zone",
+        "Corridor"
+      ],
+      "answer": 0,
+      "explanation": "A nucleus is the central and most important part of something, around which other parts develop."
+    },
+    {
+      "id": "q126",
+      "entryId": "l20-service",
+      "question": "Work done to meet people's needs that does not produce a physical product, such as banking or education, is a what?",
+      "choices": [
+        "Raw material",
+        "Service",
+        "Commodity",
+        "Manufactured good"
+      ],
+      "answer": 1,
+      "explanation": "A service is work done to meet people's needs that does not produce a physical product, such as transport, banking, education or health care."
+    },
+    {
+      "id": "q127",
+      "entryId": "l20-tertiary-sector",
+      "question": "The part of the economy that provides services rather than producing raw materials or goods is called the what?",
+      "choices": [
+        "Primary sector",
+        "Secondary sector",
+        "Tertiary sector",
+        "Extractive sector"
+      ],
+      "answer": 2,
+      "explanation": "The tertiary sector is the part of the economy that provides services rather than producing raw materials or goods."
+    },
+    {
+      "id": "q128",
+      "entryId": "l20-demand",
+      "question": "The amount of a product or service that people want and are able to buy is called what?",
+      "choices": [
+        "Supply",
+        "Output",
+        "Turnover",
+        "Demand"
+      ],
+      "answer": 3,
+      "explanation": "Demand is the amount of a product or service that people want and are able to buy."
+    },
+    {
+      "id": "q129",
+      "entryId": "l20-infrastructure",
+      "question": "The basic systems and structures a country needs to work well, such as roads, ports and power supply, are its what?",
+      "choices": [
+        "Infrastructure",
+        "Legislation",
+        "Policy",
+        "Innovation"
+      ],
+      "answer": 0,
+      "explanation": "Infrastructure is the basic systems and structures a country needs to work well, such as roads, ports, power supply and communication networks."
+    },
+    {
+      "id": "q130",
+      "entryId": "l20-disposable-income",
+      "question": "The money that a person or family has left to spend after paying tax and basic costs is called what?",
+      "choices": [
+        "Gross income",
+        "Disposable income",
+        "Revenue",
+        "Turnover"
+      ],
+      "answer": 1,
+      "explanation": "Disposable income is the money that a person or family has left to spend after paying tax and basic costs."
+    },
+    {
+      "id": "q131",
+      "entryId": "l20-sustainable-development",
+      "question": "Growth that meets today's needs without harming the environment or the chances of future generations is called what?",
+      "choices": [
+        "Economic restructuring",
+        "Urban sprawl",
+        "Sustainable development",
+        "Overfishing"
+      ],
+      "answer": 2,
+      "explanation": "Sustainable development is growth that meets today's needs without harming the environment or the chances of future generations."
+    },
+    {
+      "id": "q132",
+      "entryId": "l20-purchasing-power",
+      "question": "The amount of goods and services that people can buy with the money they have is their what?",
+      "choices": [
+        "Disposable income",
+        "Turnover",
+        "Revenue",
+        "Purchasing power"
+      ],
+      "answer": 3,
+      "explanation": "Purchasing power is the amount of goods and services that people can buy with the money they have."
+    },
+    {
+      "id": "q133",
+      "entryId": "l21-multimodal-transport",
+      "question": "A way of moving goods using two or more kinds of transport, such as road, rail and sea, under one plan is called what?",
+      "choices": [
+        "Multimodal transport",
+        "Inland waterway transport",
+        "Road haulage",
+        "Air freight"
+      ],
+      "answer": 0,
+      "explanation": "Multimodal transport moves goods using two or more kinds of transport under one plan."
+    },
+    {
+      "id": "q134",
+      "entryId": "l21-container",
+      "question": "A very large metal box used to carry goods on ships, trains and lorries is called a what?",
+      "choices": [
+        "Parcel",
+        "Container",
+        "Barrel",
+        "Pallet"
+      ],
+      "answer": 1,
+      "explanation": "A container is a very large metal box used to carry goods on ships, trains and lorries."
+    },
+    {
+      "id": "q135",
+      "entryId": "l21-logistics",
+      "question": "The planning and organising of how goods are stored, moved and delivered from producers to customers is called what?",
+      "choices": [
+        "Marketing",
+        "Accounting",
+        "Logistics",
+        "Insurance"
+      ],
+      "answer": 2,
+      "explanation": "Logistics is the planning and organising of how goods are stored, moved and delivered from producers to customers."
+    },
+    {
+      "id": "q136",
+      "entryId": "l21-seaport",
+      "question": "A town or harbour on the coast where ships load and unload goods is called a what?",
+      "choices": [
+        "Airport",
+        "Border gate",
+        "Railway station",
+        "Seaport"
+      ],
+      "answer": 3,
+      "explanation": "A seaport is a town or harbour on the coast where ships load and unload goods."
+    },
+    {
+      "id": "q137",
+      "entryId": "l21-expressway",
+      "question": "A wide road with few junctions where vehicles can travel fast over long distances is called an what?",
+      "choices": [
+        "Expressway",
+        "Ring road",
+        "Local road",
+        "Track"
+      ],
+      "answer": 0,
+      "explanation": "An expressway is a wide road with few junctions where vehicles can travel fast over long distances."
+    },
+    {
+      "id": "q138",
+      "entryId": "l21-inland-waterway",
+      "question": "A river or canal inside a country that boats and barges use to carry goods and people is called an what?",
+      "choices": [
+        "Sea lane",
+        "Inland waterway",
+        "Pipeline",
+        "Railway"
+      ],
+      "answer": 1,
+      "explanation": "An inland waterway is a river or canal inside a country that boats and barges use to carry goods and people."
+    },
+    {
+      "id": "q139",
+      "entryId": "l21-cargo",
+      "question": "The goods carried by a ship, aircraft or large vehicle are called what?",
+      "choices": [
+        "Passengers",
+        "Crew",
+        "Cargo",
+        "Luggage"
+      ],
+      "answer": 2,
+      "explanation": "Cargo is the goods carried by a ship, aircraft or large vehicle."
+    },
+    {
+      "id": "q140",
+      "entryId": "l21-telecommunications",
+      "question": "The sending of messages, voice and data over long distances by telephone, radio, internet and satellite is called what?",
+      "choices": [
+        "The postal service",
+        "Logistics",
+        "Transport",
+        "Telecommunications"
+      ],
+      "answer": 3,
+      "explanation": "Telecommunications is the sending of messages, voice and data over long distances by telephone, radio, internet and satellite."
+    },
+    {
+      "id": "q141",
+      "entryId": "l21-high-speed-rail",
+      "question": "A railway system with special trains that travel much faster than ordinary trains is called what?",
+      "choices": [
+        "High-speed rail",
+        "Metro",
+        "Tram",
+        "Cable car"
+      ],
+      "answer": 0,
+      "explanation": "High-speed rail is a railway system with special trains that travel much faster than ordinary trains."
+    },
+    {
+      "id": "q142",
+      "entryId": "l22-trade-surplus",
+      "question": "A situation in which a country sells more to other countries than it buys from them is called a what?",
+      "choices": [
+        "Trade deficit",
+        "Trade surplus",
+        "Balanced trade",
+        "Tariff"
+      ],
+      "answer": 1,
+      "explanation": "A trade surplus occurs when a country sells more to other countries than it buys from them."
+    },
+    {
+      "id": "q143",
+      "entryId": "l22-trade-deficit",
+      "question": "A situation in which a country buys more from other countries than it sells to them is called a what?",
+      "choices": [
+        "Trade surplus",
+        "Quota",
+        "Trade deficit",
+        "Subsidy"
+      ],
+      "answer": 2,
+      "explanation": "A trade deficit is a situation in which a country buys more from other countries than it sells to them."
+    },
+    {
+      "id": "q144",
+      "entryId": "l22-export",
+      "question": "A product or service that is sold to another country is called an what?",
+      "choices": [
+        "Import",
+        "Tariff",
+        "Quota",
+        "Export"
+      ],
+      "answer": 3,
+      "explanation": "An export is a product or service that is sold to another country."
+    },
+    {
+      "id": "q145",
+      "entryId": "l22-import",
+      "question": "A product or service that is bought from another country is called an what?",
+      "choices": [
+        "Import",
+        "Export",
+        "Subsidy",
+        "Tariff"
+      ],
+      "answer": 0,
+      "explanation": "An import is a product or service that is bought from another country."
+    },
+    {
+      "id": "q146",
+      "entryId": "l22-tariff",
+      "question": "A tax that a government puts on goods that come into the country from abroad is called a what?",
+      "choices": [
+        "Subsidy",
+        "Tariff",
+        "Quota",
+        "Embargo"
+      ],
+      "answer": 1,
+      "explanation": "A tariff is a tax a government puts on goods that come into the country from abroad."
+    },
+    {
+      "id": "q147",
+      "entryId": "l22-ecotourism",
+      "question": "Travel to natural areas that is organised to protect the environment and help local people is called what?",
+      "choices": [
+        "Mass tourism",
+        "Business travel",
+        "Ecotourism",
+        "Sightseeing"
+      ],
+      "answer": 2,
+      "explanation": "Ecotourism is travel to natural areas that is organised to protect the environment and help local people."
+    },
+    {
+      "id": "q148",
+      "entryId": "l22-heritage",
+      "question": "Buildings, traditions and places from the past that are valued and passed on to future generations are called what?",
+      "choices": [
+        "Wildlife",
+        "Scenery",
+        "Cuisine",
+        "Heritage"
+      ],
+      "answer": 3,
+      "explanation": "Heritage is buildings, traditions and places from the past that are valued and passed on to future generations."
+    },
+    {
+      "id": "q149",
+      "entryId": "l22-e-commerce",
+      "question": "The buying and selling of goods and services over the internet is called what?",
+      "choices": [
+        "E-commerce",
+        "Wholesale",
+        "Retail",
+        "Barter"
+      ],
+      "answer": 0,
+      "explanation": "E-commerce is the buying and selling of goods and services over the internet."
+    },
+    {
+      "id": "q150",
+      "entryId": "l22-package-tour",
+      "question": "A holiday sold at one price that includes travel, accommodation and sometimes meals and activities is called a what?",
+      "choices": [
+        "Day trip",
+        "Package tour",
+        "Conference",
+        "Cruise"
+      ],
+      "answer": 1,
+      "explanation": "A package tour is a holiday sold at one price that includes travel, accommodation and sometimes meals and activities."
+    },
+    {
+      "id": "q151",
+      "entryId": "l22-free-trade-agreement",
+      "question": "A deal between countries to lower or remove taxes and other limits on the goods they trade with each other is called a what?",
+      "choices": [
+        "Tariff",
+        "Quota",
+        "Free trade agreement",
+        "Embargo"
+      ],
+      "answer": 2,
+      "explanation": "A free trade agreement is a deal between countries to lower or remove taxes and other limits on the goods they trade with each other."
+    },
+    {
+      "id": "q152",
+      "entryId": "l24-terraced-field",
+      "question": "A flat step cut into a hillside so that crops, especially rice, can be grown on steep land is called a what?",
+      "choices": [
+        "Plain",
+        "Plateau",
+        "Delta",
+        "Terraced field"
+      ],
+      "answer": 3,
+      "explanation": "A terraced field is a flat step cut into a hillside so that crops, especially rice, can be grown on steep land."
+    },
+    {
+      "id": "q153",
+      "entryId": "l24-hydropower",
+      "question": "Electricity produced by using the force of fast-moving water, usually water falling from a dam, is called what?",
+      "choices": [
+        "Hydropower",
+        "Thermal power",
+        "Wind power",
+        "Solar power"
+      ],
+      "answer": 0,
+      "explanation": "Hydropower is electricity produced by using the force of fast-moving water, usually water falling from a dam."
+    },
+    {
+      "id": "q154",
+      "entryId": "l24-cascade",
+      "question": "A series of dams or power stations built one after another along the same river is called a what?",
+      "choices": [
+        "Cluster",
+        "Cascade",
+        "Corridor",
+        "Network"
+      ],
+      "answer": 1,
+      "explanation": "A cascade is a series of dams or power stations built one after another along the same river."
+    },
+    {
+      "id": "q155",
+      "entryId": "l24-border-gate",
+      "question": "An official place on a national border where people and goods are checked before they cross into another country is called a what?",
+      "choices": [
+        "Seaport",
+        "Airport",
+        "Border gate",
+        "Ring road"
+      ],
+      "answer": 2,
+      "explanation": "A border gate is an official place on a national border where people and goods are checked before they cross into another country."
+    },
+    {
+      "id": "q156",
+      "entryId": "l24-mineral-deposit",
+      "question": "A natural place underground where a large amount of a useful mineral, such as coal or iron, is found is called a what?",
+      "choices": [
+        "Reservoir",
+        "Aquifer",
+        "Estuary",
+        "Mineral deposit"
+      ],
+      "answer": 3,
+      "explanation": "A mineral deposit is a natural place underground where a large amount of a useful mineral is found."
+    },
+    {
+      "id": "q157",
+      "entryId": "l24-shifting-cultivation",
+      "question": "A traditional way of farming in which people clear a patch of land, grow crops on it for a few years and then move on is called what?",
+      "choices": [
+        "Shifting cultivation",
+        "Intensive farming",
+        "Crop rotation",
+        "Terrace farming"
+      ],
+      "answer": 0,
+      "explanation": "Shifting cultivation is a traditional way of farming in which people clear a patch of land, grow crops on it for a few years and then move on."
+    },
+    {
+      "id": "q158",
+      "entryId": "l24-tea-plantation",
+      "question": "A large area of land where tea plants are grown in rows for their leaves is called a what?",
+      "choices": [
+        "Orchard",
+        "Tea plantation",
+        "Pasture",
+        "Vineyard"
+      ],
+      "answer": 1,
+      "explanation": "A tea plantation is a large area of land where tea plants are grown in rows for their leaves."
+    },
+    {
+      "id": "q159",
+      "entryId": "l25-dyke",
+      "question": "A long wall of earth or stone built beside a river or the sea to stop water from flooding the land is called a what?",
+      "choices": [
+        "Dam",
+        "Canal",
+        "Dyke",
+        "Sluice gate"
+      ],
+      "answer": 2,
+      "explanation": "A dyke is a long wall of earth or stone built beside a river or the sea to stop water from flooding the land."
+    },
+    {
+      "id": "q160",
+      "entryId": "l25-alluvial-soil",
+      "question": "Fertile soil made of mud and sand that a river carries and leaves behind on flat land is called what?",
+      "choices": [
+        "Laterite",
+        "Acid sulphate soil",
+        "Ferralitic soil",
+        "Alluvial soil"
+      ],
+      "answer": 3,
+      "explanation": "Alluvial soil is fertile soil made of mud and sand that a river carries and leaves behind on flat land."
+    },
+    {
+      "id": "q161",
+      "entryId": "l25-craft-village",
+      "question": "A village where many families make traditional handmade products, such as pottery or silk, and pass their skills down through generations is called a what?",
+      "choices": [
+        "Craft village",
+        "Industrial park",
+        "Export zone",
+        "New town"
+      ],
+      "answer": 0,
+      "explanation": "A craft village is a village where many families make traditional handmade products and pass their skills down through generations."
+    },
+    {
+      "id": "q162",
+      "entryId": "l25-groundwater",
+      "question": "Water that is found under the ground in soil and rocks, and is often pumped up for use, is called what?",
+      "choices": [
+        "Surface water",
+        "Groundwater",
+        "Brine",
+        "Wastewater"
+      ],
+      "answer": 1,
+      "explanation": "Groundwater is water that is found under the ground in soil and rocks, and is often pumped up for use."
+    },
+    {
+      "id": "q163",
+      "entryId": "l25-flood-control",
+      "question": "The measures, such as dykes and reservoirs, that people use to stop rivers from flooding their land are called what?",
+      "choices": [
+        "Land reclamation",
+        "Irrigation",
+        "Flood control",
+        "Drainage"
+      ],
+      "answer": 2,
+      "explanation": "Flood control is the measures, such as dykes and reservoirs, that people use to stop rivers from flooding their land."
+    },
+    {
+      "id": "q164",
+      "entryId": "l25-low-lying",
+      "question": "Land that is only a little above the level of the sea or a river is described as what?",
+      "choices": [
+        "Upland",
+        "Alpine",
+        "Elevated",
+        "Low-lying"
+      ],
+      "answer": 3,
+      "explanation": "Low-lying land is located only a little above the level of the sea or a river."
+    },
+    {
+      "id": "q165",
+      "entryId": "l25-land-reclamation",
+      "question": "The process of turning sea, marsh or wasteland into land that people can farm or build on is called what?",
+      "choices": [
+        "Land reclamation",
+        "Land subsidence",
+        "Soil erosion",
+        "Deforestation"
+      ],
+      "answer": 0,
+      "explanation": "Land reclamation is the process of turning sea, marsh or wasteland into land that people can farm or build on."
+    },
+    {
+      "id": "q166",
+      "entryId": "l27-karst",
+      "question": "A landscape formed from the dissolution of soluble rocks such as limestone, characterised by caves, sinkholes and underground rivers, is called what?",
+      "choices": [
+        "Plateau",
+        "Karst",
+        "Delta",
+        "Dune"
+      ],
+      "answer": 1,
+      "explanation": "Karst is a landscape formed from the dissolution of soluble rocks such as limestone, characterised by caves, sinkholes and underground rivers."
+    },
+    {
+      "id": "q167",
+      "entryId": "l27-open-pit-mining",
+      "question": "A method of extracting minerals by removing surface layers of earth rather than tunnelling underground is called what?",
+      "choices": [
+        "Underground mining",
+        "Placer mining",
+        "Open-pit mining",
+        "Dredging"
+      ],
+      "answer": 2,
+      "explanation": "Open-pit mining is a method of extracting minerals by removing surface layers of earth rather than tunnelling underground."
+    },
+    {
+      "id": "q168",
+      "entryId": "l27-underground-mining",
+      "question": "A method of extracting minerals through tunnels and shafts dug beneath the earth's surface is called what?",
+      "choices": [
+        "Open-pit mining",
+        "Surface mining",
+        "Strip mining",
+        "Underground mining"
+      ],
+      "answer": 3,
+      "explanation": "Underground mining is a method of extracting minerals through tunnels and shafts dug beneath the earth's surface."
+    },
+    {
+      "id": "q169",
+      "entryId": "l27-lagoon",
+      "question": "A shallow body of water separated from the sea by a barrier such as a sandbar or reef is called a what?",
+      "choices": [
+        "Lagoon",
+        "Estuary",
+        "Delta",
+        "Strait"
+      ],
+      "answer": 0,
+      "explanation": "A lagoon is a shallow body of water separated from the sea by a barrier such as a sandbar or reef."
+    },
+    {
+      "id": "q170",
+      "entryId": "l27-siltation",
+      "question": "The process by which fine sediment is deposited in rivers, reservoirs or harbours, reducing depth and capacity, is called what?",
+      "choices": [
+        "Erosion",
+        "Siltation",
+        "Weathering",
+        "Desertification"
+      ],
+      "answer": 1,
+      "explanation": "Siltation is the process by which fine sediment is deposited in rivers, reservoirs or harbours, reducing depth and capacity."
+    },
+    {
+      "id": "q171",
+      "entryId": "l28-drip-irrigation",
+      "question": "A way of watering crops by letting water fall slowly and directly onto the roots through small pipes is called what?",
+      "choices": [
+        "Flood irrigation",
+        "Sprinkler irrigation",
+        "Drip irrigation",
+        "Canal irrigation"
+      ],
+      "answer": 2,
+      "explanation": "Drip irrigation lets water fall slowly and directly onto crop roots through small pipes."
+    },
+    {
+      "id": "q172",
+      "entryId": "l28-bauxite",
+      "question": "A reddish rock that is the main source of aluminium is called what?",
+      "choices": [
+        "Iron ore",
+        "Coal",
+        "Limestone",
+        "Bauxite"
+      ],
+      "answer": 3,
+      "explanation": "Bauxite is a reddish rock that is the main source of aluminium."
+    },
+    {
+      "id": "q173",
+      "entryId": "l28-basalt",
+      "question": "A hard, dark rock formed when lava from a volcano cools down, whose soil suits coffee and rubber, is called what?",
+      "choices": [
+        "Basalt",
+        "Limestone",
+        "Kaolin",
+        "Laterite"
+      ],
+      "answer": 0,
+      "explanation": "Basalt is a hard, dark rock formed when lava from a volcano cools down; soil from basalt is deep and fertile."
+    },
+    {
+      "id": "q174",
+      "entryId": "l28-coffee",
+      "question": "A plant grown for its seeds, which are dried, roasted and ground to make a popular hot drink, is called what?",
+      "choices": [
+        "Tea",
+        "Coffee",
+        "Pepper",
+        "Cashew"
+      ],
+      "answer": 1,
+      "explanation": "Coffee is a plant grown for its seeds, which are dried, roasted and ground to make a popular hot drink."
+    },
+    {
+      "id": "q175",
+      "entryId": "l28-plateau",
+      "question": "A large area of high, fairly flat land is called a what?",
+      "choices": [
+        "Plain",
+        "Valley",
+        "Plateau",
+        "Basin"
+      ],
+      "answer": 2,
+      "explanation": "A plateau is a large area of high, fairly flat land."
+    },
+    {
+      "id": "q176",
+      "entryId": "l28-salt-pan",
+      "question": "A shallow area where sea water is left in the sun until the water dries up and the salt remains is called a what?",
+      "choices": [
+        "Brine tank",
+        "Salt marsh",
+        "Lagoon",
+        "Salt pan"
+      ],
+      "answer": 3,
+      "explanation": "A salt pan is a shallow area where sea water is left in the sun until the water dries up and the salt remains."
+    },
+    {
+      "id": "q177",
+      "entryId": "l28-wind-farm",
+      "question": "An area with many wind turbines that produce electricity together is called a what?",
+      "choices": [
+        "Wind farm",
+        "Solar farm",
+        "Power station",
+        "Grid"
+      ],
+      "answer": 0,
+      "explanation": "A wind farm is an area with many wind turbines that produce electricity together."
+    },
+    {
+      "id": "q178",
+      "entryId": "l28-desertification",
+      "question": "The process by which fertile land becomes dry, poor and unable to support crops is called what?",
+      "choices": [
+        "Afforestation",
+        "Desertification",
+        "Irrigation",
+        "Reclamation"
+      ],
+      "answer": 1,
+      "explanation": "Desertification is the process by which fertile land becomes dry, poor and unable to support crops."
+    },
+    {
+      "id": "q179",
+      "entryId": "l28-intercropping",
+      "question": "The growing of two or more different crops on the same piece of land at the same time is called what?",
+      "choices": [
+        "Monoculture",
+        "Crop rotation",
+        "Intercropping",
+        "Shifting cultivation"
+      ],
+      "answer": 2,
+      "explanation": "Intercropping is the growing of two or more different crops on the same piece of land at the same time."
+    },
+    {
+      "id": "q180",
+      "entryId": "l28-transshipment",
+      "question": "The moving of goods from one ship to another at a port during a long journey is called what?",
+      "choices": [
+        "Containerisation",
+        "Storage",
+        "Packaging",
+        "Transshipment"
+      ],
+      "answer": 3,
+      "explanation": "Transshipment is the moving of goods from one ship to another at a port during a long journey."
+    },
+    {
+      "id": "q181",
+      "entryId": "l29-border-guard",
+      "question": "A soldier or officer whose job is to protect and control a country's border is called a what?",
+      "choices": [
+        "Border guard",
+        "Coast guard",
+        "Customs officer",
+        "Militia"
+      ],
+      "answer": 0,
+      "explanation": "A border guard is a soldier or officer whose job is to protect and control a country's border."
+    },
+    {
+      "id": "q182",
+      "entryId": "l29-frontier",
+      "question": "The line or area where one country ends and another begins is called the what?",
+      "choices": [
+        "Coastline",
+        "Frontier",
+        "Baseline",
+        "Hinterland"
+      ],
+      "answer": 1,
+      "explanation": "A frontier is the line or area where one country ends and another begins."
+    },
+    {
+      "id": "q183",
+      "entryId": "l29-deter",
+      "question": "To make someone decide not to do something, especially by making them afraid of the result, is to what?",
+      "choices": [
+        "Deploy",
+        "Consolidate",
+        "Deter",
+        "Reinforce"
+      ],
+      "answer": 2,
+      "explanation": "To deter is to make someone decide not to do something, especially by making them afraid of the result."
+    },
+    {
+      "id": "q184",
+      "entryId": "l29-outpost",
+      "question": "A small military base or settlement far from the main centres of a country is called an what?",
+      "choices": [
+        "Metropolis",
+        "Capital",
+        "Hub",
+        "Outpost"
+      ],
+      "answer": 3,
+      "explanation": "An outpost is a small military base or settlement far from the main centres of a country."
+    },
+    {
+      "id": "q185",
+      "entryId": "l29-vigilance",
+      "question": "The careful watching for possible danger or trouble is called what?",
+      "choices": [
+        "Vigilance",
+        "Cohesion",
+        "Solidarity",
+        "Stability"
+      ],
+      "answer": 0,
+      "explanation": "Vigilance is the careful watching for possible danger or trouble."
+    },
+    {
+      "id": "q186",
+      "entryId": "l31-saltwater-intrusion",
+      "question": "The movement of sea water into rivers, canals and underground water so that fresh water becomes salty is called what?",
+      "choices": [
+        "Desalination",
+        "Saltwater intrusion",
+        "Irrigation",
+        "Inundation"
+      ],
+      "answer": 1,
+      "explanation": "Saltwater intrusion is the movement of sea water into rivers, canals or underground water, making fresh water salty."
+    },
+    {
+      "id": "q187",
+      "entryId": "l31-estuary",
+      "question": "The wide part of a river where it meets the sea and fresh water mixes with salt water is called an what?",
+      "choices": [
+        "Delta",
+        "Lagoon",
+        "Estuary",
+        "Floodplain"
+      ],
+      "answer": 2,
+      "explanation": "An estuary is the wide part of a river where it meets the sea and fresh water mixes with salt water."
+    },
+    {
+      "id": "q188",
+      "entryId": "l31-floodplain",
+      "question": "Flat, low land next to a river that is covered by water when the river floods is called a what?",
+      "choices": [
+        "Plateau",
+        "Ridge",
+        "Terrace",
+        "Floodplain"
+      ],
+      "answer": 3,
+      "explanation": "A floodplain is flat, low land next to a river that is covered by water when the river floods."
+    },
+    {
+      "id": "q189",
+      "entryId": "l31-floating-market",
+      "question": "A market where traders sell goods from boats on a river or canal is called a what?",
+      "choices": [
+        "Floating market",
+        "Wholesale market",
+        "Night market",
+        "Supermarket"
+      ],
+      "answer": 0,
+      "explanation": "A floating market is a market where traders sell goods from boats on a river or canal."
+    },
+    {
+      "id": "q190",
+      "entryId": "l31-sluice-gate",
+      "question": "A gate that can be opened or closed to control the flow of water in a canal or river is called a what?",
+      "choices": [
+        "Dyke",
+        "Sluice gate",
+        "Dam",
+        "Weir"
+      ],
+      "answer": 1,
+      "explanation": "A sluice gate is a gate that can be opened or closed to control the flow of water in a canal or river."
+    },
+    {
+      "id": "q191",
+      "entryId": "l31-subsidence",
+      "question": "The slow sinking of land to a lower level is called what?",
+      "choices": [
+        "Uplift",
+        "Erosion",
+        "Subsidence",
+        "Deposition"
+      ],
+      "answer": 2,
+      "explanation": "Subsidence is the slow sinking of land to a lower level."
+    },
+    {
+      "id": "q192",
+      "entryId": "l31-granary",
+      "question": "A building for storing grain, or an area that produces large amounts of grain, is called a what?",
+      "choices": [
+        "Market",
+        "Port",
+        "Depot",
+        "Granary"
+      ],
+      "answer": 3,
+      "explanation": "A granary is a building for storing grain; it also refers to an area that produces large amounts of grain."
+    },
+    {
+      "id": "q193",
+      "entryId": "l33-coral-reef",
+      "question": "A long ridge in shallow sea formed from the hard skeletons of tiny animals called corals, home to many sea creatures, is called a what?",
+      "choices": [
+        "Coral reef",
+        "Continental shelf",
+        "Ocean trench",
+        "Sea stack"
+      ],
+      "answer": 0,
       "explanation": "A coral reef is a ridge in shallow sea formed from coral skeletons and provides a home for many sea creatures."
+    },
+    {
+      "id": "q194",
+      "entryId": "l33-sovereignty",
+      "question": "The full and independent power of a state to govern its own land, sea and air space without control by others is called what?",
+      "choices": [
+        "Jurisdiction",
+        "Sovereignty",
+        "Navigation",
+        "Surveillance"
+      ],
+      "answer": 1,
+      "explanation": "Sovereignty is the full and independent power of a state to govern its own land, sea and air space without control by others."
+    },
+    {
+      "id": "q195",
+      "entryId": "l33-jurisdiction",
+      "question": "The official legal power of a state to make and enforce laws in a particular area is called what?",
+      "choices": [
+        "Sovereignty",
+        "A patrol",
+        "Jurisdiction",
+        "Surveillance"
+      ],
+      "answer": 2,
+      "explanation": "Jurisdiction is the official legal power of a state to make and enforce laws in a particular area."
+    },
+    {
+      "id": "q196",
+      "entryId": "l33-oil-spill",
+      "question": "An accident in which oil escapes from a ship or platform into the sea and pollutes it is called an what?",
+      "choices": [
+        "Oil field",
+        "Drilling",
+        "Refinery",
+        "Oil spill"
+      ],
+      "answer": 3,
+      "explanation": "An oil spill is an accident in which oil escapes from a ship or platform into the sea and pollutes it."
+    },
+    {
+      "id": "q197",
+      "entryId": "l33-sea-lane",
+      "question": "A regular route across the sea that ships follow, especially a busy international one, is called a what?",
+      "choices": [
+        "Sea lane",
+        "Strait",
+        "Canal",
+        "Port"
+      ],
+      "answer": 0,
+      "explanation": "A sea lane is a regular route across the sea that ships follow, especially a busy international one."
+    },
+    {
+      "id": "q198",
+      "entryId": "l33-strait",
+      "question": "A narrow strip of sea between two areas of land, often used by ships as a passage, is called a what?",
+      "choices": [
+        "Gulf",
+        "Strait",
+        "Bay",
+        "Lagoon"
+      ],
+      "answer": 1,
+      "explanation": "A strait is a narrow strip of sea between two areas of land, often used by ships as a passage."
+    },
+    {
+      "id": "q199",
+      "entryId": "l33-maritime",
+      "question": "Connected with the sea, especially with ships, sea trade or coastal activities, is described as what?",
+      "choices": [
+        "Inland",
+        "Rural",
+        "Maritime",
+        "Aerial"
+      ],
+      "answer": 2,
+      "explanation": "Maritime means connected with the sea, especially with ships, sea trade or coastal activities."
+    },
+    {
+      "id": "q200",
+      "entryId": "l33-territorial-integrity",
+      "question": "The principle that the borders of a state, including its land and waters, must be respected and not be changed by force is called what?",
+      "choices": [
+        "Jurisdiction",
+        "Navigation",
+        "Surveillance",
+        "Territorial integrity"
+      ],
+      "answer": 3,
+      "explanation": "Territorial integrity is the principle that the borders of a state, including its land and waters, must be respected and not be changed by force."
     }
   ]
 }

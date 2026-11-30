@@ -22,9 +22,10 @@ classes to look up one word or flip a card. Both moments are first-class; neithe
 A bilingual English–Vietnamese field guide to the Grade 12 geography curriculum, read as a
 five-chapter atlas of Vietnam: physical geography, population, economic sectors, regions and
 seas, and local geography. Each chapter pairs a photograph with a short field note. Behind the
-atlas sits the complete handbook: 23 lessons and 558 terms with IPA, part of speech,
-definitions, Vietnamese meanings and worked examples, a flashcard view of every entry, and
-twenty practice questions with an explanation after every answer.
+atlas sits the complete handbook: 24 lessons and 574 terms with IPA, part of speech,
+definitions, Vietnamese meanings and worked examples, a flashcard view of every entry, and a
+bank of two hundred practice questions, forty drawn at random per attempt, with an explanation
+after every answer and a points-based score.
 
 ## Positioning
 
@@ -36,7 +37,7 @@ experience is sacrificed to the scenery.
 ## Operating Context
 
 - Revision across a school year, and last-mile lookup during a lesson or a break.
-- The manuscript is the authority: `G12 Geography Vocabulary Handbook.md`, 23 lessons, 558 terms.
+- The manuscript is the authority: `G12 Geography Vocabulary Handbook.md`, 24 lessons, 574 terms.
 - The five atlas chapters group that material in curriculum order; they are an editorial route
   into the handbook, not a replacement for lesson numbers or entry wording.
 - Students read Vietnamese and English side by side; diacritics and IPA must survive every
@@ -51,8 +52,9 @@ experience is sacrificed to the scenery.
   sections with photographs and field notes, and routes into the handbook and practice.
 - Handbook: accent-insensitive search, real Bài index, book spread and flashcard views of the
   same entry, saved reading position.
-- Practice: one fixed bank of 20 four-option questions, locked immediate feedback, results with
-  review links back into the handbook.
+- Practice: a bank of 200 four-option questions; each attempt draws 40 at random, with locked
+  immediate feedback, a points-and-percentage score, back navigation, and results with review
+  links back into the handbook.
 - No live map service, no network dependency at runtime beyond the shipped assets.
 - WCAG 2.1 AA is the agreed bar.
 - Deployment target is undecided; the build must work from a sub-directory.
@@ -71,7 +73,7 @@ experience is sacrificed to the scenery.
 
 ## Evidence on Hand
 
-- `G12 Geography Vocabulary Handbook.md` — authoritative manuscript, 5,671 lines.
+- `G12 Geography Vocabulary Handbook.md` — authoritative manuscript, 5,835 lines.
 - `1.png` cover composition, `2.png` lesson opener, `3.png` vocabulary spread.
 - `D:/Projects/class logo reveal/k56-koi-reveal/Logo nền trong.png` — 2000 × 1500 transparent
   class artwork.

@@ -1,8 +1,8 @@
 {
   "source": "G12 Geography Vocabulary Handbook.md",
-  "sourceSha256": "4337cb60cb0e9c96bf7c36f9f19f550c4ac06f2dae7e2a5d371c2dc864c1f61c",
-  "lessonCount": 23,
-  "entryCount": 558,
+  "sourceSha256": "8d5d4557b4a3aa163c41922cf17342c90e465b1f3b81fcd0e5ec6bc30d005acc",
+  "lessonCount": 24,
+  "entryCount": 574,
   "perLesson": [
     {
       "number": 1,
@@ -79,6 +79,10 @@
     {
       "number": 25,
       "entries": 20
+    },
+    {
+      "number": 27,
+      "entries": 16
     },
     {
       "number": 28,

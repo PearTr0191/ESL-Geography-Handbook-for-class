@@ -9,8 +9,11 @@ import {
   commitAnswer,
   createAttempt,
   isValidAttempt,
+  previousAttempt,
   restoreAttempt,
+  reviewAttempt,
   scoreAttempt,
+  selectedQuestions,
   validateQuizBank,
   validateWayground,
   type AttemptState,
@@ -21,10 +24,9 @@ mountShell("challenge");
 void mountTerrain();
 
 const bank = validateQuizBank(bankData);
-const questions = bank.questions;
 const resources = validateWayground(waygroundData);
 const storageKey = "attempt";
-const storageVersion = 1;
+const storageVersion = 2;
 const main = document.querySelector<HTMLElement>("[data-practice]");
 const intro = document.querySelector<HTMLElement>("[data-practice-intro]");
 const startButton = document.querySelector<HTMLButtonElement>("[data-start]");
@@ -49,7 +51,8 @@ main.insertBefore(region, document.querySelector(".wayground"));
 const saved = readSession(storageKey, storageVersion, (value): value is AttemptState =>
   isValidAttempt(value, bank),
 );
-let state = saved.value ? restoreAttempt(saved.value, bank) : createAttempt(bank.revision);
+let state = saved.value ? restoreAttempt(saved.value, bank) : createAttempt(bank);
+let questions: QuizQuestion[] = selectedQuestions(bank, state);
 
 function persist(): void {
   writeSession(storageKey, storageVersion, state);
@@ -83,7 +86,7 @@ function renderQuestion(question: QuizQuestion): void {
   const bar = make("span", "practice__progressbar");
   bar.setAttribute("aria-hidden", "true");
   const fill = make("span", "practice__progressbar-fill");
-  fill.style.width = `${((state.currentIndex + 1) / questions.length) * 100}%`;
+  fill.style.transform = `scaleX(${(state.currentIndex + 1) / questions.length})`;
   bar.append(fill);
   const heading = make("h2", "practice__question-title", question.question);
   heading.id = "practice-question-heading";
@@ -119,12 +122,22 @@ function renderQuestion(question: QuizQuestion): void {
   });
 
   region.replaceChildren(questionBlock, choices);
+
   if (answered) {
     const feedback = make("p", "practice__feedback", question.explanation);
     feedback.dataset.feedback = "";
-    const next = makeButton(state.currentIndex === questions.length - 1 ? "See results" : "Next question", "btn btn--primary practice__next", "next");
-    region.append(feedback, next);
+    region.append(feedback);
   }
+
+  const nav = make("div", "practice__nav");
+  if (state.currentIndex > 0) {
+    nav.append(makeButton("Previous question", "btn btn--ghost practice__prev", "prev"));
+  }
+  if (answered) {
+    const isLast = state.currentIndex === questions.length - 1;
+    nav.append(makeButton(isLast ? "See results" : "Next question", "btn btn--primary practice__next", "next"));
+  }
+  if (nav.childElementCount > 0) region.append(nav);
 }
 
 function renderResults(): void {
@@ -133,14 +146,24 @@ function renderResults(): void {
   const scoreWrap = make("div", "practice__score");
   scoreWrap.setAttribute("aria-hidden", "true");
   scoreWrap.append(
-    make("span", "practice__score-numeral", String(score)),
-    make("span", "practice__score-suffix", `/ ${questions.length}`),
+    make("span", "practice__score-numeral", String(score.correct)),
+    make("span", "practice__score-suffix", `/ ${score.total}`),
   );
-  const heading = make("h2", "practice__results-title", `${score} of ${questions.length} correct`);
+  const heading = make("h2", "practice__results-title", `${score.correct} of ${score.total} correct`);
   heading.tabIndex = -1;
   result.append(scoreWrap, heading);
 
-  if (score === questions.length) {
+  const breakdown = make("p", "practice__score-breakdown");
+  breakdown.append(
+    make("span", "practice__score-points", `${score.points} / ${score.maxPoints} points`),
+    make("span", "practice__score-separator", "·"),
+    make("span", "practice__score-percent", `${score.percentage}%`),
+    make("span", "practice__score-separator", "·"),
+    make("span", "practice__score-band", score.band),
+  );
+  result.append(breakdown);
+
+  if (score.correct === score.total) {
     result.append(make("p", "practice__completion", "Perfect score. You know your geography vocabulary."));
   } else {
     const misses = make("div", "practice__misses");
@@ -162,11 +185,15 @@ function renderResults(): void {
     result.append(misses);
   }
 
-  result.append(makeButton("Practise again", "btn btn--primary practice__retake", "retake"));
+  const resultActions = make("div", "practice__result-actions");
+  resultActions.append(makeButton("Practise again", "btn btn--primary practice__retake", "retake"));
+  resultActions.append(makeButton("Review answers", "btn btn--ghost practice__review-set", "review"));
+  result.append(resultActions);
   region.replaceChildren(result);
 }
 
-function render(focus?: "first-answer" | "next" | "retake" | "results"): void {
+function render(focus?: "first-answer" | "next" | "prev" | "retake" | "results" | "review"): void {
+  questions = selectedQuestions(bank, state);
   const isIntro = state.stage === "intro";
   setIntroVisibility(isIntro);
   startControl.hidden = !isIntro;
@@ -180,17 +207,21 @@ function render(focus?: "first-answer" | "next" | "retake" | "results"): void {
     renderResults();
   }
 
-  if (focus === "first-answer") region.querySelector<HTMLButtonElement>("[data-choice]")?.focus();
+  if (focus === "first-answer" && state.stage === "question") region.querySelector<HTMLButtonElement>("[data-choice]")?.focus();
   if (focus === "next") region.querySelector<HTMLButtonElement>("[data-action='next']")?.focus();
+  if (focus === "prev") region.querySelector<HTMLButtonElement>("[data-action='prev']")?.focus();
   if (focus === "retake") region.querySelector<HTMLButtonElement>("[data-action='retake']")?.focus();
+  if (focus === "review") region.querySelector<HTMLButtonElement>("[data-action='review']")?.focus();
   if (focus === "results") region.querySelector<HTMLElement>(".practice__results-title")?.focus();
 }
 
-startControl.addEventListener("click", () => {
-  state = { ...createAttempt(bank.revision), stage: "question" };
+function startFresh(): void {
+  state = { ...createAttempt(bank), stage: "question" };
   persist();
   render("first-answer");
-});
+}
+
+startControl.addEventListener("click", startFresh);
 
 region.addEventListener("click", (event) => {
   const target = event.target;
@@ -211,13 +242,20 @@ region.addEventListener("click", (event) => {
     }
   } else if (button.dataset.action === "next") {
     announcement.textContent = "";
-    state = advanceAttempt(state, bank);
+    state = advanceAttempt(state);
     persist();
-    render(state.stage === "question" ? "first-answer" : state.stage === "results" ? "results" : undefined);
+    render(state.stage === "question" ? "first-answer" : state.stage === "results" ? "results" : "next");
+  } else if (button.dataset.action === "prev") {
+    announcement.textContent = "";
+    state = previousAttempt(state);
+    persist();
+    render("prev");
   } else if (button.dataset.action === "retake") {
-    state = { ...createAttempt(bank.revision), stage: "question" };
+    startFresh();
+  } else if (button.dataset.action === "review") {
+    state = reviewAttempt(state);
     persist();
-    render("first-answer");
+    render("prev");
   }
 });
 

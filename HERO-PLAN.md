@@ -237,7 +237,7 @@ native scroll, static reduced-motion/no-JS map.
 ## 14. Reconciliation with `IMPLEMENTATION-PLAN.md`
 
 This proposal changes the **home hero only**. Keep the original plan's source manuscript,
-23-lesson/558-term baseline, logo credits, static multi-page routes, reader, flashcards, quiz,
+24-lesson/574-term baseline, logo credits, static multi-page routes, reader, flashcards, quiz,
 Wayground behavior, and production contract.
 
 | Original requirement | Hero-plan resolution |

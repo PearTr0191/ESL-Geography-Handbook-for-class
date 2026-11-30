@@ -21,6 +21,7 @@
   min-height: var(--hit);
   display: inline-flex;
   align-items: center;
+  padding-inline: var(--sp-1);
   text-decoration: none;
   color: var(--ink-soft);
 }
@@ -79,6 +80,11 @@
 
 .legal__doc a:hover {
   color: var(--focus);
+}
+
+.legal__crumbs a:active,
+.legal__doc a:active {
+  opacity: 0.72;
 }
 
 .legal__doc code {

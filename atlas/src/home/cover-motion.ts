@@ -1,6 +1,8 @@
 ﻿export function mountCoverMotion(): void {
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   mountWheelGlide(reduced);
+  mountReveal(reduced);
+  mountCountUp(reduced);
   const scene = document.querySelector<HTMLElement>(".atlas-scene");
   const map = document.querySelector<HTMLElement>("[data-map]");
   const plate = document.querySelector<HTMLElement>("[data-map-plate]");
@@ -150,4 +152,83 @@ function mountWheelGlide(reduced: MediaQueryList): void {
   reduced.addEventListener("change", stop);
   fine.addEventListener("change", stop);
   document.addEventListener("visibilitychange", stop);
+}
+
+/**
+ * Reveals each chapter and the closing block once, as it scrolls into view.
+ * Content is never left hidden: without IntersectionObserver, or under reduced
+ * motion, everything is shown immediately.
+ */
+function mountReveal(reduced: MediaQueryList): void {
+  const targets = Array.from(document.querySelectorAll<HTMLElement>(".atlas-chapter, .atlas-finish"));
+  if (!targets.length) return;
+
+  const showAll = (): void => {
+    for (const target of targets) target.classList.add("is-visible");
+  };
+
+  if (reduced.matches || typeof IntersectionObserver === "undefined") {
+    showAll();
+    return;
+  }
+
+  document.documentElement.classList.add("reveal-ready");
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
+    }
+  }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+
+  for (const target of targets) observer.observe(target);
+
+  reduced.addEventListener("change", () => {
+    if (!reduced.matches) return;
+    observer.disconnect();
+    showAll();
+  });
+}
+
+/**
+ * Counts the cover figures up from zero once, starting as the row appears.
+ * The final values are always restored exactly, and reduced motion skips it.
+ */
+function mountCountUp(reduced: MediaQueryList): void {
+  const nodes = Array.from(document.querySelectorAll<HTMLElement>(".atlas-cover__figures strong"));
+  if (!nodes.length || reduced.matches) return;
+
+  const targets = nodes.map((node) => ({ node, value: Number((node.textContent ?? "").replace(/[^0-9]/g, "")) }));
+  if (targets.some((target) => !Number.isFinite(target.value))) return;
+
+  // Zero them before the row fades in, so the count never runs backwards.
+  for (const { node } of targets) node.textContent = "0";
+
+  const duration = 900;
+  let frame = 0;
+  let start = 0;
+
+  const settle = (): void => {
+    for (const { node, value } of targets) node.textContent = String(value);
+  };
+
+  const step = (now: number): void => {
+    if (!start) start = now;
+    const progress = Math.min(1, (now - start) / duration);
+    const eased = 1 - Math.pow(1 - progress, 3);
+    for (const { node, value } of targets) node.textContent = String(Math.round(value * eased));
+    if (progress < 1) frame = requestAnimationFrame(step);
+    else settle();
+  };
+
+  const begin = window.setTimeout(() => {
+    frame = requestAnimationFrame(step);
+  }, 240);
+
+  reduced.addEventListener("change", () => {
+    if (!reduced.matches) return;
+    window.clearTimeout(begin);
+    cancelAnimationFrame(frame);
+    settle();
+  });
 }

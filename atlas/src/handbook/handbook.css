@@ -1,4 +1,4 @@
-/* The reader is the cover opened flat: one contents column and lifted leaves. */
+﻿/* The reader is the cover opened flat: one contents column and lifted leaves. */
 
 .reader {
   display: grid;
@@ -85,6 +85,11 @@
   font-size: var(--step-control);
   font-weight: 600;
   cursor: pointer;
+  transition: color 140ms ease;
+}
+
+.viewswitch label:hover {
+  color: var(--ink);
 }
 
 .viewswitch input:checked + label {
@@ -198,6 +203,10 @@
   padding-inline-start: var(--sp-2);
 }
 
+.lesson-index__link:active {
+  background: color-mix(in srgb, var(--ink) 9%, transparent);
+}
+
 .lesson-index__picker-label,
 .lesson-index__picker {
   display: none;
@@ -212,8 +221,16 @@
 
 .reader__lesson-head {
   display: grid;
-  gap: var(--sp-2);
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: var(--sp-4);
   padding-bottom: var(--sp-2);
+}
+
+.reader__lesson-head-text {
+  display: grid;
+  gap: var(--sp-2);
+  min-width: 0;
 }
 
 .reader__lesson-title {
@@ -226,6 +243,74 @@
 .reader__lesson-title-vi {
   color: var(--ink-soft);
   font-style: italic;
+}
+
+/* The lesson's own completion mark, sitting on the subtitle's line. */
+.lesson-done {
+  display: inline-flex;
+  align-items: center;
+  justify-self: end;
+  align-self: end;
+  gap: var(--sp-2);
+  min-height: var(--hit);
+  margin-bottom: var(--sp-1);
+  padding-inline: var(--sp-4);
+  white-space: nowrap;
+  border: 1px solid color-mix(in srgb, var(--ink) 32%, transparent);
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--paper-lift) 62%, transparent);
+  color: var(--ink-soft);
+  font-size: var(--step-label);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease,
+    transform var(--dur-press) var(--ease-out);
+}
+
+.lesson-done::before {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  border: 1px solid currentColor;
+  border-radius: var(--radius-pill);
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.lesson-done:hover {
+  border-color: color-mix(in srgb, var(--ink) 52%, transparent);
+  background: var(--paper-lift);
+  color: var(--ink);
+}
+
+.lesson-done:active {
+  transform: scale(0.97);
+}
+
+.lesson-done:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Done: the one green in the book, matching the challenge's correct answer. */
+.lesson-done--done {
+  border-color: #315f3d;
+  background: #e1eadb;
+  color: #24512f;
+}
+
+.lesson-done--done::before {
+  border-color: #315f3d;
+  background: #315f3d;
+}
+
+.lesson-done--done:hover {
+  border-color: #315f3d;
+  background: #d9e4d2;
+  color: #1d4527;
 }
 
 .spread {
@@ -358,19 +443,6 @@
   inset-inline: auto var(--sp-5);
 }
 
-.leaf__tab {
-  position: absolute;
-  inset-block-start: 0;
-  inset-inline-end: var(--sp-5);
-  padding: var(--sp-1) var(--sp-2);
-  border-bottom: 1px solid color-mix(in srgb, var(--ink) 28%, transparent);
-  background: color-mix(in srgb, var(--ochre) 26%, var(--paper-lift));
-  color: var(--ink-soft);
-  font-size: 0.72rem;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-}
-
 .term-navigation {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
@@ -427,6 +499,12 @@
   min-height: var(--hit);
   color: var(--ink-soft);
   font-size: var(--step-label);
+  transition: color 140ms ease;
+}
+
+.lesson-ends__link:hover {
+  color: var(--ink);
+  text-decoration: underline;
 }
 
 /* One card surface grows to its examples; navigation remains outside it. */
@@ -476,6 +554,17 @@
   font-weight: 600;
   text-align: start;
   cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease,
+    transform var(--dur-press) var(--ease-out);
+}
+
+.flashcard__action:hover,
+.search-results__clear:hover,
+.search-results__more:hover {
+  border-bottom-color: var(--ink);
+  background: color-mix(in srgb, var(--ink) 6%, transparent);
 }
 
 .flashcard__action:active,
@@ -555,6 +644,42 @@
   pointer-events: none;
 }
 
+/* The signature: the sheet lifts, holds, and gives way to the page beneath. */
+.reader__sheet-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 46;
+  pointer-events: none;
+  perspective: 1200px;
+}
+
+.reader__sheet {
+  position: fixed;
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--radius-sheet);
+  background: var(--paper);
+  box-shadow: var(--shadow-float);
+  pointer-events: none;
+  backface-visibility: hidden;
+  will-change: transform, opacity;
+}
+
+/* A card is shaken off the table rather than wiped. */
+.reader__card-exit {
+  position: fixed;
+  inset: 0;
+  z-index: 46;
+  pointer-events: none;
+}
+
+.reader__card-exit__card {
+  position: fixed;
+  margin: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
 .reader__paper-flight,
 .reader__inactive-flight,
 .reader__term-flight {
@@ -605,8 +730,7 @@
    --------------------------------------------------------------------------- */
 
 .reader__bar {
-  position: sticky;
-  top: calc(var(--header-h) + var(--sp-2));
+  position: relative;
   z-index: 20;
   margin-inline: calc(var(--sp-3) * -1);
   padding: var(--sp-3);
@@ -659,6 +783,23 @@
   background: color-mix(in srgb, var(--ochre) 20%, transparent);
   box-shadow: inset 2px 0 0 var(--ochre);
   padding-inline-start: var(--sp-2);
+}
+
+/* A finished lesson keeps a green tab in the contents, whatever is open. */
+.lesson-index__link--done,
+.lesson-index__link--done[aria-current="true"] {
+  background: #e1eadb;
+  box-shadow: inset 2px 0 0 #315f3d;
+  color: #24512f;
+}
+
+.lesson-index__link--done .lesson-index__number {
+  color: #315f3d;
+}
+
+.lesson-index__link--done:hover {
+  background: #d9e4d2;
+  color: #1d4527;
 }
 
 .leaf {
@@ -723,6 +864,7 @@
   to { opacity: 1; transform: none; }
 }
 
+
 @media (prefers-reduced-motion: reduce) {
   .flashcard__back,
   .search-results__group {
@@ -767,7 +909,6 @@
   .reader__bar {
     align-items: stretch;
     gap: var(--sp-3);
-    position: static;
   }
 
   .search {
@@ -776,6 +917,18 @@
 
   .viewswitch {
     justify-self: start;
+  }
+
+  /* The subtitle needs the full measure on a phone, so the mark drops below it. */
+  .reader__lesson-head {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: var(--sp-2);
+  }
+
+  .lesson-done {
+    justify-self: start;
+    margin-bottom: 0;
   }
 
   .leaf,
@@ -790,12 +943,12 @@
   }
 
   .term-navigation__button {
-    padding-inline: 0;
-    font-size: 0.8rem;
+    padding-inline: var(--sp-2);
+    font-size: 0.8125rem;
   }
 
   .term-navigation__position {
-    font-size: 0.78rem;
+    font-size: 0.8125rem;
   }
 
   .lesson-ends {

@@ -112,6 +112,11 @@ button {
   background: color-mix(in srgb, var(--ink) 86%, #000);
 }
 
+.btn--quiet:hover {
+  border-color: color-mix(in srgb, var(--ink) 55%, transparent);
+  background: var(--paper-lift);
+}
+
 /* Translucent functional layer: content scrolls beneath it. */
 .material {
   background: var(--material);

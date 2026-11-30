@@ -256,6 +256,22 @@
   transition-duration: 90ms;
 }
 
+.site-nav a:active {
+  background: color-mix(in srgb, var(--ink) 14%, transparent);
+}
+
+.site-footer__list a:active {
+  color: var(--paper);
+}
+
+.site-footer__base a:active {
+  color: var(--paper-lift);
+}
+
+.brand:active .brand__crest {
+  transform: scale(0.97);
+}
+
 .site-card__icon {
   display: grid;
   place-items: center;
@@ -304,6 +320,8 @@
 .site-footer__base a {
   color: inherit;
   text-underline-offset: 0.18em;
+  /* Inline vertical padding grows the tap target without moving the line box. */
+  padding-block: 0.85rem;
   transition: color var(--dur-press) ease;
 }
 
@@ -392,8 +410,11 @@ body:not(.has-cover) .site-nav a::after {
   transition: transform 220ms var(--ease-out);
 }
 
-body:not(.has-cover) .site-nav a:hover::after,
 body:not(.has-cover) .site-nav a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+body:not(.has-cover) .site-nav a:hover::after {
   transform: scaleX(1);
 }
 

@@ -2,7 +2,7 @@
 
 ## Implementation brief for Kilo
 
-Build a three-page English–Vietnamese study site for A9K56 at Foreign Language Specialized School. A student should be able to uncover Vietnam’s terrain, open a particular vocabulary entry, switch that entry into a flashcard, and practise with a 20-question quiz. The first visit should feel like opening the class’s printed handbook. The tenth visit should get a student to a word in seconds.
+Build a three-page English–Vietnamese study site for A9K56 at Foreign Language Specialized School. A student should be able to uncover Vietnam’s terrain, open a particular vocabulary entry, switch that entry into a flashcard, and practise with a 40-question quiz drawn at random from a bank of 200. The first visit should feel like opening the class’s printed handbook. The tenth visit should get a student to a word in seconds.
 
 The class approved the printed cover as the visual reference, Vietnam as the hero centrepiece, a white provincial map over colour satellite imagery that shows via liquid cursor reveal, and independent practice with immediate explanations. Use **A9K56** and **Foreign Language Specialized School** for public credits. The A9K56 koi mark belongs in the header and the PTCNN crest in the footer. Grade 12 describes the material. Omit the teacher credit visible on the original cover.
 
@@ -23,7 +23,7 @@ Start in `D:/Projects/gỡ địa/`. The source brief mentioned a DOCX. The actu
 | `D:/Projects/class logo reveal/k56-koi-reveal/Logo nền trong.png` | Confirmed 2000 × 1500 transparent class artwork, showing the koi, A9 and K56 lettering. Trim transparent padding on an exported copy. Keep the original proportions and colours. |
 | Official PTCNN artwork | The school homepage references a 625 × 629 RGBA crest. Fetch the original once during asset preparation, preserve its blue and white artwork, and serve a local derivative in the footer. [Official crest](https://ulis.vnu.edu.vn/files/uploads/2023/08/Logo-CNN-BIG.png) · [School website](https://flss.vnu.edu.vn/) |
 
-The current manuscript contains **23 lessons, 558 term headings, 558 definitions, 558 English examples and 1,116 Vietnamese lines beginning with an arrow**. Use this per-lesson baseline to catch an importer that accidentally attaches an entry to its neighbour.
+The current manuscript contains **24 lessons, 574 term headings, 574 definitions, 574 English examples and 1,148 Vietnamese lines beginning with an arrow**. Use this per-lesson baseline to catch an importer that accidentally attaches an entry to its neighbour.
 
 | Bài | 1 | 2 | 3 | 5 | 7 | 8 | 9 | 11 | 12 | 13 | 14 | 16 | 17 | 18 | 20 | 21 | 22 | 24 | 25 | 28 | 29 | 31 | 33 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -139,9 +139,9 @@ Use a deterministic build-time importer for the manuscript. This is the single s
 
 ## 8. Challenge yourself
 
-Use one fixed, authored bank of **20 questions** for the first release. Each question has four plausible options, one defensible answer and a short explanation immediately after the student commits an answer. English is the default question language. Keep the language accessible to Grade 12 ESL learners. A Vietnamese word may appear where translation is the skill being tested. Use the handbook to settle the answer and avoid questions that depend on current population figures or political interpretation.
+Use one fixed, authored bank of **200 questions** for the first release. Each attempt draws **40 questions at random** from the bank and keeps that selection for the whole attempt, so a refresh or Back does not reshuffle it. Each question has four plausible options, one defensible answer and a short explanation immediately after the student commits an answer. English is the default question language. Keep the language accessible to Grade 12 ESL learners. A Vietnamese word may appear where translation is the skill being tested. Use the handbook to settle the answer and avoid questions that depend on current population figures or political interpretation.
 
-**Authoring blueprint.** The targets below exist in the source. Write fresh questions, alternating short applications and vocabulary recognition. Allocate five items to each row. Interleave the groups in the published order. This gives a model 20 defined learning objectives without dictating awkward wording.
+**Authoring blueprint.** The bank spans all 24 lessons; the twenty targets below are the anchor entries each new question should stay close to. Write fresh questions, alternating short applications and vocabulary recognition, and vary the correct position across the four options. Interleave the groups in the published order.
 
 | Area | Five target entries and task angles |
 |---|---|
@@ -154,11 +154,11 @@ Use one fixed, authored bank of **20 questions** for the first release. Each que
 
 | Practice state | Behaviour |
 |---|---|
-| Introduction | “20 questions” and “Get an explanation after every answer.” **Start practice** opens question 1. No timer. |
-| Awaiting answer | Show “Question n of 20”, the question as a heading and four answer buttons. The student may read or keyboard-focus every option. Activating an option commits it once. |
-| Feedback | Retain the selected answer. Visibly identify both the chosen answer and the correct one if they differ. Use text and an icon as well as colour. Announce the short explanation in a polite live region. **Next question** advances on demand. On question 20 use **See results**. Repeated taps and refreshes cannot award extra points. |
-| Results | Show “x of 20 correct”. For each miss, show the question, chosen answer, correct answer, explanation and a link to its exact handbook entry in Book view. For a perfect score, show a short completion message and **Practise again**. All results have a retake action. |
-| Leave and return | Store bank revision, answers by stable question ID, current index and stage in session storage. Rehydrate valid state on refresh or Back, including an answered question before Next. A review link can open in the same tab without losing results. A fresh attempt clears prior choices. A mismatched bank revision or invalid state starts a new attempt. Derive the score from committed answers. |
+| Introduction | “40 questions, drawn from a bank of 200” and “Get an explanation after every answer.” **Start practice** draws 40 questions at random and opens question 1. No timer. |
+| Awaiting answer | Show “Question n of 40”, the question as a heading and four answer buttons. The student may read or keyboard-focus every option. Activating an option commits it once. A **Previous question** control is available whenever the student is past the first question. |
+| Feedback | Retain the selected answer. Visibly identify both the chosen answer and the correct one if they differ. Use text and an icon as well as colour. Announce the short explanation in a polite live region. **Next question** advances on demand; **Previous question** steps back to an answered question without losing committed answers. On question 40 use **See results**. Repeated taps and refreshes cannot award extra points. |
+| Results | Show “x of 40 correct”, the points earned out of the maximum, the percentage and a performance band. For each miss, show the question, chosen answer, correct answer, explanation and a link to its exact handbook entry in Book view. For a perfect score, show a short completion message. All results have **Practise again** (a fresh random 40) and **Review answers** (return to the last question and step back through the set). |
+| Leave and return | Store bank revision, the 40 selected question IDs, answers by stable question ID, current index and stage in session storage. Rehydrate valid state on refresh or Back, including an answered question before Next and the exact selection. A review link can open in the same tab without losing results. A fresh attempt clears prior choices and draws a new 40. A mismatched bank revision or invalid state starts a new attempt. Derive the score from committed answers. |
 | Wayground | Below the main practice experience, show **Wayground practice** and “Additional practice links will appear here.” Render this as plain text while the resource list is empty. Adding a valid HTTPS title/URL pair replaces the empty message with a working link. |
 
 ## 9. Architecture and file responsibilities
@@ -186,7 +186,7 @@ These are proposed checks for implementation. The plan itself was prepared throu
 
 | Surface | Pass condition |
 |---|---|
-| Source integrity | Report each of the 23 lesson counts from §1, 558 unique entry IDs and every required field. Inspect the first and last entry, a starred lesson, the escaped plural tag, a long Vietnamese example, and Lesson 18 against the original. Every quiz item resolves to one real lesson entry. |
+| Source integrity | Report each of the 24 lesson counts from §1, 574 unique entry IDs and every required field. Inspect the first and last entry, a starred lesson, the escaped plural tag, a long Vietnamese example, and Lesson 18 against the original. Every quiz item resolves to one real lesson entry. |
 | Home and identity | The hero opens white with a recognisable Vietnam silhouette and internal borders. The colour reveal is actual local satellite imagery. Compare the two institutional marks to their originals. Check the exact credits and ensure no teacher byline appears in live copy or in a reused image crop. |
 | Map geometry and input | Check north, centre and south at desktop, then resize and repeat. The aperture tracks the pointer even after page scroll. Sea outside the land clip stays paper-coloured. Full reveal and restore work with keyboard and touch. Drag vertically over the map on a phone and verify normal scrolling. Simulate a failed raster and open the handbook from the same page. |
 | Scroll sequence | At about 25% progress the camera is moving sideways between opener and entry. At 50% the bilingual entry is steady and readable. At 75% the card transition is under way. Reverse scroll and verify the same poses. Scroll beyond the section in both directions; resize mid-scene; use Page Down, End and the skip link. Reduced motion produces three fully readable figures. |
@@ -231,7 +231,7 @@ Each session reports changed files, commands and results, unresolved issues, and
 
 ### Packet 4 — Question bank — Luna or Flash
 
-> In D:/Projects/gỡ địa, read IMPLEMENTATION-PLAN.md §§6, 8 and 9 plus the relevant entries in G12 Geography Vocabulary Handbook.md. Own only atlas/src/data/quiz.json and atlas/src/data/wayground.json. Author exactly 20 original four-option questions using the five targets in each curriculum area. Include immediate explanatory feedback and the exact source entry ID. Vary answer positions and interleave the four areas. If atlas/quiz-bank.js exists from the earlier prompt, reconcile and reuse its suitable items. Check every option set for one defensible answer. Leave Wayground as an empty array. Report topic distribution, count of validated entry links and any item whose wording needed correction.
+> In D:/Projects/gỡ địa, read IMPLEMENTATION-PLAN.md §§6, 8 and 9 plus the relevant entries in G12 Geography Vocabulary Handbook.md. Own only atlas/src/data/quiz.json and atlas/src/data/wayground.json. Author a bank of 200 original four-option questions spanning all 24 lessons, keeping each item close to a real source entry. Include immediate explanatory feedback and the exact source entry ID. Vary answer positions across the four options. If atlas/quiz-bank.js exists from the earlier prompt, reconcile and reuse its suitable items. Check every option set for one defensible answer. Leave Wayground as an empty array. Report topic distribution, count of validated entry links and any item whose wording needed correction.
 
 ### Packet 5 — Reader, flashcards and search — Sol
 

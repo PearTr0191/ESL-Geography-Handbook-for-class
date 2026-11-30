@@ -9,8 +9,8 @@ const projectDirectory = path.resolve(atlasDirectory, "..");
 const sourceName = "G12 Geography Vocabulary Handbook.md";
 const sourcePath = path.join(projectDirectory, sourceName);
 const generatedDirectory = path.join(atlasDirectory, "src", "data", "generated");
-const expectedNumbers = [1, 2, 3, 5, 7, 8, 9, 11, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24, 25, 28, 29, 31, 33];
-const expectedCounts = [19, 33, 34, 19, 19, 19, 20, 20, 34, 20, 20, 20, 35, 20, 20, 33, 33, 20, 20, 35, 23, 20, 22];
+const expectedNumbers = [1, 2, 3, 5, 7, 8, 9, 11, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24, 25, 27, 28, 29, 31, 33];
+const expectedCounts = [19, 33, 34, 19, 19, 19, 20, 20, 34, 20, 20, 20, 35, 20, 20, 33, 33, 20, 20, 16, 35, 23, 20, 22];
 const failures = [];
 
 async function readJson(name) {
@@ -48,8 +48,8 @@ if (Array.isArray(lessons)) {
 
   const allEntries = lessons.flatMap((lesson) => Array.isArray(lesson?.entries) ? lesson.entries : []);
   const ids = allEntries.map((entry) => entry?.id);
-  if (allEntries.length !== 558) failures.push(`Expected 558 entries; received ${allEntries.length}`);
-  if (new Set(ids).size !== 558) failures.push(`Expected 558 unique entry IDs; received ${new Set(ids).size} unique IDs`);
+  if (allEntries.length !== 574) failures.push(`Expected 574 entries; received ${allEntries.length}`);
+  if (new Set(ids).size !== 574) failures.push(`Expected 574 unique entry IDs; received ${new Set(ids).size} unique IDs`);
   const fieldNames = ["id", "term", "ipa", "partOfSpeech", "definitionEn", "meaningVi", "exampleEn", "exampleVi"];
   for (const [entryNumber, entry] of allEntries.entries()) {
     for (const field of fieldNames) {
@@ -71,15 +71,15 @@ if (Array.isArray(lessons)) {
 
 if (source !== undefined && sourceBuffer) {
   const arrowLineCount = source.split(/\r?\n/).filter((line) => line.startsWith("→")).length;
-  if (arrowLineCount !== 1116) failures.push(`Expected 1,116 arrow lines in source; received ${arrowLineCount}`);
+  if (arrowLineCount !== 1148) failures.push(`Expected 1,148 arrow lines in source; received ${arrowLineCount}`);
   if (manifest?.sourceSha256 !== createHash("sha256").update(sourceBuffer).digest("hex")) {
     failures.push("manifest.json sourceSha256 does not match the current manuscript");
   }
 }
 
 if (manifest) {
-  if (manifest.lessonCount !== 23) failures.push(`manifest lessonCount must be 23; received ${manifest.lessonCount}`);
-  if (manifest.entryCount !== 558) failures.push(`manifest entryCount must be 558; received ${manifest.entryCount}`);
+  if (manifest.lessonCount !== 24) failures.push(`manifest lessonCount must be 24; received ${manifest.lessonCount}`);
+  if (manifest.entryCount !== 574) failures.push(`manifest entryCount must be 574; received ${manifest.entryCount}`);
   if (JSON.stringify(manifest.perLesson) !== JSON.stringify(expectedNumbers.map((number, index) => ({ number, entries: expectedCounts[index] })))) {
     failures.push("manifest perLesson does not match the required counts");
   }
@@ -109,15 +109,15 @@ try {
 }
 
 console.log("Content validation report");
-console.log(`Lessons: ${Array.isArray(lessons) ? lessons.length : "unavailable"} / 23`);
-console.log(`Entries: ${Array.isArray(lessons) ? lessons.reduce((sum, lesson) => sum + (lesson.entries?.length ?? 0), 0) : "unavailable"} / 558`);
+console.log(`Lessons: ${Array.isArray(lessons) ? lessons.length : "unavailable"} / 24`);
+console.log(`Entries: ${Array.isArray(lessons) ? lessons.reduce((sum, lesson) => sum + (lesson.entries?.length ?? 0), 0) : "unavailable"} / 574`);
 if (Array.isArray(lessons)) {
   for (const [index, lesson] of lessons.entries()) {
     console.log(`Bài ${lesson.number}: ${lesson.entries?.length ?? 0} entries (expected ${expectedCounts[index] ?? "none"})`);
   }
 }
-console.log(`Arrow lines: ${source === undefined ? "unavailable" : source.split(/\r?\n/).filter((line) => line.startsWith("→")).length} / 1116`);
-console.log(`Unique IDs: ${Array.isArray(lessons) ? new Set(lessons.flatMap((lesson) => lesson.entries?.map((entry) => entry.id) ?? [])).size : "unavailable"} / 558`);
+console.log(`Arrow lines: ${source === undefined ? "unavailable" : source.split(/\r?\n/).filter((line) => line.startsWith("→")).length} / 1148`);
+console.log(`Unique IDs: ${Array.isArray(lessons) ? new Set(lessons.flatMap((lesson) => lesson.entries?.map((entry) => entry.id) ?? [])).size : "unavailable"} / 574`);
 
 if (failures.length > 0) {
   console.error(`FAIL (${failures.length} issue${failures.length === 1 ? "" : "s"})`);
