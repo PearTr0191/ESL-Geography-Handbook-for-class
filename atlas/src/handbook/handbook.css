@@ -972,3 +972,31 @@
     display: none;
   }
 }
+
+/* Pronunciation button beside the IPA line */
+.audio-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  margin-inline-start: var(--sp-1);
+  padding: 0;
+  border: 1px solid color-mix(in srgb, var(--ink) 24%, transparent);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition: color 140ms ease, border-color 140ms ease, background-color 140ms ease;
+}
+
+.audio-button:hover {
+  color: var(--ink);
+  border-color: color-mix(in srgb, var(--ink) 45%, transparent);
+  background: color-mix(in srgb, var(--ink) 5%, transparent);
+}
+
+.audio-button:active {
+  background: color-mix(in srgb, var(--ink) 10%, transparent);
+}

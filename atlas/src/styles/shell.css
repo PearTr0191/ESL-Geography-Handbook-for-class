@@ -43,18 +43,79 @@
   object-fit: contain;
 }
 
-.brand__text {
+/* Title lockup, header and footer, in the site's own voice: the heading face
+   over a tracked uppercase label. */
+.lockup {
   display: grid;
-  line-height: 1.1;
+  justify-items: start;
+  gap: 2px;
 }
 
-.brand__school {
-  font-family: var(--font-script);
-  font-size: clamp(1.15rem, 1.05rem + 0.45vw, 1.55rem);
+.lockup__subject {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.015em;
+}
+
+/* Same accent as the current-page underline in the nav. Lighter than the word,
+   so the brackets frame it without competing. */
+.lockup__bracket {
   font-weight: 600;
+  color: var(--ochre);
+}
+
+.lockup__series {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+/* In the header a hairline sets the title apart from the marks. Two short
+   lines, so it never has to wrap and stays within the 46px logo. */
+.brand__text {
+  padding-left: var(--sp-3);
+  border-left: var(--rule-fine);
   color: var(--ink-soft);
-  letter-spacing: 0;
-  line-height: 1.15;
+  transform-origin: left center;
+  transition:
+    color var(--dur-press) ease,
+    transform var(--dur-press) var(--ease-out);
+}
+
+.brand .lockup__subject {
+  color: var(--ink);
+}
+
+.brand .lockup__series {
+  white-space: nowrap;
+}
+
+.brand:hover .brand__text {
+  color: var(--ink);
+}
+
+.brand:active .brand__text {
+  transform: scale(0.97);
+}
+
+/* Smallest phones: tighten the lockup so the title keeps its single line. */
+@media (max-width: 22.5rem) {
+  .brand {
+    gap: var(--sp-2);
+  }
+
+  .brand__text {
+    padding-left: var(--sp-2);
+  }
+
+  .brand .lockup__subject {
+    font-size: 1.3125rem;
+  }
 }
 
 .site-nav {
@@ -103,10 +164,13 @@
     justify-content: space-between;
   }
 
+  /* Widths follow the labels, so "Challenge yourself" stays on one line. */
   .site-nav a {
-    flex: 1 1 0;
+    flex: 1 1 auto;
     justify-content: center;
-    padding-inline: var(--sp-2);
+    padding-inline: var(--sp-1);
+    font-size: clamp(0.8125rem, 3.8vw, var(--step-control));
+    white-space: nowrap;
   }
 }
 
@@ -169,8 +233,6 @@
 
 .site-footer__credit strong {
   color: var(--paper);
-  font-size: var(--step-control);
-  letter-spacing: 0.02em;
 }
 
 .site-footer__credit p {

@@ -40,6 +40,15 @@ const SOCIAL: Array<{ key: string; label: string; handle: string; href: string; 
 
 const LICENSE_URL = "https://opensource.org/license/mit";
 
+/**
+ * The title shared by header and footer: <Geography> over a small label.
+ * The brackets are entities because this string is parsed as HTML.
+ */
+function titleMarkup(series: string): string {
+  return `<span class="lockup__subject"><span class="lockup__bracket" aria-hidden="true">&lt;</span>Geography<span class="lockup__bracket" aria-hidden="true">&gt;</span></span>
+        <span class="lockup__series">${series}</span>`;
+}
+
 function headerMarkup(active: RouteName): string {
   const links = NAV.map(
     (item) =>
@@ -53,8 +62,8 @@ function headerMarkup(active: RouteName): string {
     <a class="brand" href="${route("")}" data-nav="home">
       <img class="brand__crest" src="${CREST}" alt="" width="34" height="34" />
       <img class="brand__mark" src="${CLASS_LOGO}" alt="A9K56" width="60" height="46" />
-      <span class="brand__text">
-        <span class="brand__school">ESL - Geography Handbook</span>
+      <span class="brand__text lockup">
+        ${titleMarkup("ESL · Handbook")}
       </span>
     </a>
     <nav class="site-nav" aria-label="Primary">${links}</nav>
@@ -95,8 +104,10 @@ function footerMarkup(active: RouteName): string {
           <img class="site-footer__mark" src="${CLASS_LOGO}" alt="A9K56" width="60" height="46" loading="lazy" decoding="async" />
         </div>
         <div class="site-footer__credit">
-          <strong>ESL - Geography Vocabulary Handbook</strong>
-          <p>Grade 12 geography vocabulary, English–Vietnamese. Class artwork by A9K56.</p>
+          <strong class="lockup">
+        ${titleMarkup("ESL · Vocabulary Handbook")}
+          </strong>
+          <p>Grade 12's Geography Vocabulary Handbook, made by virtue of FLSS's English as a Second Language program. Class artwork by A9K56.</p>
           <p>${artworkCredit}</p>
         </div>
       </div>

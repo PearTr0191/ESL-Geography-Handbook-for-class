@@ -7,6 +7,7 @@ import { writeLocal } from "../shared/storage.js";
 import { createViewMotion } from "./motion.js";
 import { readDoneLessons, writeDoneLessons } from "./progress.js";
 import { bindViewDrag } from "./view-drag.js";
+import { createAudioButton } from "../shared/audio.js";
 import {
   adjacentLessonLocation,
   changeReaderView,
@@ -224,7 +225,7 @@ function renderLeaf(lesson: Lesson, entry: Entry, pageNumber: number, active: bo
   const meta = el("p", "leaf__meta");
   const ipa = el("span", "ipa", `/${entry.ipa}/`);
   const part = el("span", "leaf__pos", `(${entry.partOfSpeech})`);
-  meta.append(ipa, part);
+  meta.append(ipa, part, createAudioButton(entry.term));
   const rule = el("hr", "rule");
   const definition = el("p", "leaf__def", entry.definitionEn);
   const meaning = el("p", "leaf__vi", entry.meaningVi);
@@ -301,7 +302,7 @@ function renderCard(lesson: Lesson, entry: Entry): void {
   term.tabIndex = -1;
   term.dataset.termAnchor = "";
   const meta = el("p", "flashcard__meta");
-  meta.append(el("span", "ipa", `/${entry.ipa}/`), el("span", "flashcard__pos", `(${entry.partOfSpeech})`));
+  meta.append(el("span", "ipa", `/${entry.ipa}/`), el("span", "flashcard__pos", `(${entry.partOfSpeech})`), createAudioButton(entry.term));
   const reveal = el("button", "flashcard__action", "Reveal answer");
   reveal.type = "button";
   reveal.setAttribute("aria-controls", "flashcard-answer");

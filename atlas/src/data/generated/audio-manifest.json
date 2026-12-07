@@ -1,0 +1,5149 @@
+{
+  "version": 1,
+  "counts": {
+    "terms": 571,
+    "commons": 0,
+    "tts": 571
+  },
+  "entries": {
+    "Airspace": {
+      "file": "assets/audio/airspace.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Archipelago": {
+      "file": "assets/audio/archipelago.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Baseline": {
+      "file": "assets/audio/baseline.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Coastline": {
+      "file": "assets/audio/coastline.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Contiguous zone": {
+      "file": "assets/audio/contiguous-zone.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Continental shelf": {
+      "file": "assets/audio/continental-shelf.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Coordinates": {
+      "file": "assets/audio/coordinates.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Exclusive economic zone": {
+      "file": "assets/audio/exclusive-economic-zone.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Geopolitical": {
+      "file": "assets/audio/geopolitical.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Gulf": {
+      "file": "assets/audio/gulf.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Internal waters": {
+      "file": "assets/audio/internal-waters.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Latitude": {
+      "file": "assets/audio/latitude.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Longitude": {
+      "file": "assets/audio/longitude.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Mainland": {
+      "file": "assets/audio/mainland.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Nautical mile": {
+      "file": "assets/audio/nautical-mile.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Peninsula": {
+      "file": "assets/audio/peninsula.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Province": {
+      "file": "assets/audio/province.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Territorial waters": {
+      "file": "assets/audio/territorial-waters.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Time zone": {
+      "file": "assets/audio/time-zone.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Acidic": {
+      "file": "assets/audio/acidic.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Alluvial": {
+      "file": "assets/audio/alluvial.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Anticyclone": {
+      "file": "assets/audio/anticyclone.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Cold spell": {
+      "file": "assets/audio/cold-spell.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Convergence": {
+      "file": "assets/audio/convergence.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Deciduous": {
+      "file": "assets/audio/deciduous.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Drizzle": {
+      "file": "assets/audio/drizzle.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Drought": {
+      "file": "assets/audio/drought.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Ecosystem": {
+      "file": "assets/audio/ecosystem.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Erosion": {
+      "file": "assets/audio/erosion.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Evergreen": {
+      "file": "assets/audio/evergreen.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Ferralitic soil": {
+      "file": "assets/audio/ferralitic-soil.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Flash flood": {
+      "file": "assets/audio/flash-flood.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Flood": {
+      "file": "assets/audio/flood.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Humid": {
+      "file": "assets/audio/humid.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Humidity": {
+      "file": "assets/audio/humidity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Landslide": {
+      "file": "assets/audio/landslide.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Leach": {
+      "file": "assets/audio/leach.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Monsoon": {
+      "file": "assets/audio/monsoon.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Natural disaster": {
+      "file": "assets/audio/natural-disaster.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Rainfall": {
+      "file": "assets/audio/rainfall.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Rainforest": {
+      "file": "assets/audio/rainforest.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Savanna": {
+      "file": "assets/audio/savanna.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Seasonal": {
+      "file": "assets/audio/seasonal.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sediment": {
+      "file": "assets/audio/sediment.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Solar radiation": {
+      "file": "assets/audio/solar-radiation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Trade wind": {
+      "file": "assets/audio/trade-wind.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Tributary": {
+      "file": "assets/audio/tributary.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Tropical": {
+      "file": "assets/audio/tropical.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Typhoon": {
+      "file": "assets/audio/typhoon.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Vegetation": {
+      "file": "assets/audio/vegetation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Weathering": {
+      "file": "assets/audio/weathering.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Windward": {
+      "file": "assets/audio/windward.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Adapt": {
+      "file": "assets/audio/adapt.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Alpine": {
+      "file": "assets/audio/alpine.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Altitude": {
+      "file": "assets/audio/altitude.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Cloud forest": {
+      "file": "assets/audio/cloud-forest.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Coastal plain": {
+      "file": "assets/audio/coastal-plain.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Conifer": {
+      "file": "assets/audio/conifer.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Differentiation": {
+      "file": "assets/audio/differentiation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Distinct": {
+      "file": "assets/audio/distinct.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Diversity": {
+      "file": "assets/audio/diversity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Dry season": {
+      "file": "assets/audio/dry-season.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Endemic": {
+      "file": "assets/audio/endemic.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Fauna": {
+      "file": "assets/audio/fauna.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Flora": {
+      "file": "assets/audio/flora.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Foehn": {
+      "file": "assets/audio/foehn.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Humus": {
+      "file": "assets/audio/humus.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Landscape": {
+      "file": "assets/audio/landscape.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Leeward": {
+      "file": "assets/audio/leeward.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Migratory": {
+      "file": "assets/audio/migratory.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Mountain range": {
+      "file": "assets/audio/mountain-range.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Natural region": {
+      "file": "assets/audio/natural-region.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Orientation": {
+      "file": "assets/audio/orientation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Rain shadow": {
+      "file": "assets/audio/rain-shadow.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Rainy season": {
+      "file": "assets/audio/rainy-season.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Relief": {
+      "file": "assets/audio/relief.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Rhododendron": {
+      "file": "assets/audio/rhododendron.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Shelter": {
+      "file": "assets/audio/shelter.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Slope": {
+      "file": "assets/audio/slope.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Subequatorial": {
+      "file": "assets/audio/subequatorial.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Subtropical": {
+      "file": "assets/audio/subtropical.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Temperate": {
+      "file": "assets/audio/temperate.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Temperature range": {
+      "file": "assets/audio/temperature-range.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Tidal flat": {
+      "file": "assets/audio/tidal-flat.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Zenith": {
+      "file": "assets/audio/zenith.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Zone": {
+      "file": "assets/audio/zone.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Biodiversity": {
+      "file": "assets/audio/biodiversity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Circular economy": {
+      "file": "assets/audio/circular-economy.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Conservation": {
+      "file": "assets/audio/conservation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Degradation": {
+      "file": "assets/audio/degradation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Depletion": {
+      "file": "assets/audio/depletion.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Emission": {
+      "file": "assets/audio/emission.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Endangered": {
+      "file": "assets/audio/endangered.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Exploit": {
+      "file": "assets/audio/exploit.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Extinction": {
+      "file": "assets/audio/extinction.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Habitat": {
+      "file": "assets/audio/habitat.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Legislation": {
+      "file": "assets/audio/legislation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Natural resource": {
+      "file": "assets/audio/natural-resource.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Nature reserve": {
+      "file": "assets/audio/nature-reserve.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Particulate matter": {
+      "file": "assets/audio/particulate-matter.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Pollution": {
+      "file": "assets/audio/pollution.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Recycle": {
+      "file": "assets/audio/recycle.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Renewable": {
+      "file": "assets/audio/renewable.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sustainable": {
+      "file": "assets/audio/sustainable.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Wastewater": {
+      "file": "assets/audio/wastewater.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Age structure": {
+      "file": "assets/audio/age-structure.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Ageing population": {
+      "file": "assets/audio/ageing-population.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Birth rate": {
+      "file": "assets/audio/birth-rate.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Census": {
+      "file": "assets/audio/census.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Demographic dividend": {
+      "file": "assets/audio/demographic-dividend.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Densely populated": {
+      "file": "assets/audio/densely-populated.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Ethnic group": {
+      "file": "assets/audio/ethnic-group.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Ethnic minority": {
+      "file": "assets/audio/ethnic-minority.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Family planning": {
+      "file": "assets/audio/family-planning.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Fertility rate": {
+      "file": "assets/audio/fertility-rate.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Life expectancy": {
+      "file": "assets/audio/life-expectancy.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Literacy": {
+      "file": "assets/audio/literacy.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Mortality rate": {
+      "file": "assets/audio/mortality-rate.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Natural increase": {
+      "file": "assets/audio/natural-increase.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Population density": {
+      "file": "assets/audio/population-density.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Population explosion": {
+      "file": "assets/audio/population-explosion.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Replacement level": {
+      "file": "assets/audio/replacement-level.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sex ratio": {
+      "file": "assets/audio/sex-ratio.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sparsely populated": {
+      "file": "assets/audio/sparsely-populated.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Employment": {
+      "file": "assets/audio/employment.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Informal sector": {
+      "file": "assets/audio/informal-sector.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Labour force": {
+      "file": "assets/audio/labour-force.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Labour market": {
+      "file": "assets/audio/labour-market.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Labour productivity": {
+      "file": "assets/audio/labour-productivity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Livelihood": {
+      "file": "assets/audio/livelihood.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Migrant worker": {
+      "file": "assets/audio/migrant-worker.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Occupation": {
+      "file": "assets/audio/occupation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Qualification": {
+      "file": "assets/audio/qualification.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Self-employed": {
+      "file": "assets/audio/self-employed.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Skilled": {
+      "file": "assets/audio/skilled.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Social insurance": {
+      "file": "assets/audio/social-insurance.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Underemployment": {
+      "file": "assets/audio/underemployment.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Unemployment": {
+      "file": "assets/audio/unemployment.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Unskilled": {
+      "file": "assets/audio/unskilled.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Vacancy": {
+      "file": "assets/audio/vacancy.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Vocational training": {
+      "file": "assets/audio/vocational-training.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Wage": {
+      "file": "assets/audio/wage.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Working-age": {
+      "file": "assets/audio/working-age.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Amenity": {
+      "file": "assets/audio/amenity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Commuter": {
+      "file": "assets/audio/commuter.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Congestion": {
+      "file": "assets/audio/congestion.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Conurbation": {
+      "file": "assets/audio/conurbation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Megacity": {
+      "file": "assets/audio/megacity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Metropolis": {
+      "file": "assets/audio/metropolis.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Migration": {
+      "file": "assets/audio/migration.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Municipality": {
+      "file": "assets/audio/municipality.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Overcrowded": {
+      "file": "assets/audio/overcrowded.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Rural": {
+      "file": "assets/audio/rural.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Slum": {
+      "file": "assets/audio/slum.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Smart city": {
+      "file": "assets/audio/smart-city.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Spontaneous": {
+      "file": "assets/audio/spontaneous.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Suburb": {
+      "file": "assets/audio/suburb.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Urban": {
+      "file": "assets/audio/urban.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Urban planning": {
+      "file": "assets/audio/urban-planning.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Urban population": {
+      "file": "assets/audio/urban-population.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Urban renewal": {
+      "file": "assets/audio/urban-renewal.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Urban sprawl": {
+      "file": "assets/audio/urban-sprawl.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Urbanization": {
+      "file": "assets/audio/urbanization.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Comparative advantage": {
+      "file": "assets/audio/comparative-advantage.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Corridor": {
+      "file": "assets/audio/corridor.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Diversify": {
+      "file": "assets/audio/diversify.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Dominant": {
+      "file": "assets/audio/dominant.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Driving force": {
+      "file": "assets/audio/driving-force.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Economic structure": {
+      "file": "assets/audio/economic-structure.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Equitisation": {
+      "file": "assets/audio/equitisation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Foreign direct investment": {
+      "file": "assets/audio/foreign-direct-investment.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Gross domestic product": {
+      "file": "assets/audio/gross-domestic-product.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Integration": {
+      "file": "assets/audio/integration.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Joint venture": {
+      "file": "assets/audio/joint-venture.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Liberalisation": {
+      "file": "assets/audio/liberalisation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Private sector": {
+      "file": "assets/audio/private-sector.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Proportion": {
+      "file": "assets/audio/proportion.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Reform": {
+      "file": "assets/audio/reform.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Restructuring": {
+      "file": "assets/audio/restructuring.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sector": {
+      "file": "assets/audio/sector.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Shift": {
+      "file": "assets/audio/shift.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "State-owned": {
+      "file": "assets/audio/state-owned.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Subsidy": {
+      "file": "assets/audio/subsidy.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Arable": {
+      "file": "assets/audio/arable.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Breed": {
+      "file": "assets/audio/breed.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Cash crop": {
+      "file": "assets/audio/cash-crop.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Cashew": {
+      "file": "assets/audio/cashew.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Cereal": {
+      "file": "assets/audio/cereal.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Crop rotation": {
+      "file": "assets/audio/crop-rotation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Cultivation": {
+      "file": "assets/audio/cultivation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Dairy": {
+      "file": "assets/audio/dairy.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Draught animal": {
+      "file": "assets/audio/draught-animal.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Epidemic": {
+      "file": "assets/audio/epidemic.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Fertile": {
+      "file": "assets/audio/fertile.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Fertiliser": {
+      "file": "assets/audio/fertiliser.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Geographical indication": {
+      "file": "assets/audio/geographical-indication.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Harvest": {
+      "file": "assets/audio/harvest.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Herd": {
+      "file": "assets/audio/herd.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Hybrid": {
+      "file": "assets/audio/hybrid.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Intensive": {
+      "file": "assets/audio/intensive.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Irrigation": {
+      "file": "assets/audio/irrigation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Legume": {
+      "file": "assets/audio/legume.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Livestock": {
+      "file": "assets/audio/livestock.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Mechanisation": {
+      "file": "assets/audio/mechanisation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Multiple cropping": {
+      "file": "assets/audio/multiple-cropping.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Orchard": {
+      "file": "assets/audio/orchard.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Organic": {
+      "file": "assets/audio/organic.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Paddy": {
+      "file": "assets/audio/paddy.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Pesticide": {
+      "file": "assets/audio/pesticide.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Pork": {
+      "file": "assets/audio/pork.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Poultry": {
+      "file": "assets/audio/poultry.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Rubber": {
+      "file": "assets/audio/rubber.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Speciality": {
+      "file": "assets/audio/speciality.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Staple": {
+      "file": "assets/audio/staple.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Subsistence": {
+      "file": "assets/audio/subsistence.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sugar cane": {
+      "file": "assets/audio/sugar-cane.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Yield": {
+      "file": "assets/audio/yield.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Afforestation": {
+      "file": "assets/audio/afforestation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Aquaculture": {
+      "file": "assets/audio/aquaculture.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Catch": {
+      "file": "assets/audio/catch.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Fish stock": {
+      "file": "assets/audio/fish-stock.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Fishery": {
+      "file": "assets/audio/fishery.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Forest cover": {
+      "file": "assets/audio/forest-cover.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Forestry": {
+      "file": "assets/audio/forestry.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Hatchery": {
+      "file": "assets/audio/hatchery.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Mangrove": {
+      "file": "assets/audio/mangrove.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Overfishing": {
+      "file": "assets/audio/overfishing.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Plywood": {
+      "file": "assets/audio/plywood.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Protection forest": {
+      "file": "assets/audio/protection-forest.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Pulp": {
+      "file": "assets/audio/pulp.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Regeneration": {
+      "file": "assets/audio/regeneration.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Seafood": {
+      "file": "assets/audio/seafood.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Shrimp": {
+      "file": "assets/audio/shrimp.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Timber": {
+      "file": "assets/audio/timber.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Traceability": {
+      "file": "assets/audio/traceability.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Vessel": {
+      "file": "assets/audio/vessel.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Watershed": {
+      "file": "assets/audio/watershed.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Brand": {
+      "file": "assets/audio/brand.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Certification": {
+      "file": "assets/audio/certification.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Collective": {
+      "file": "assets/audio/collective.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Concentrate": {
+      "file": "assets/audio/concentrate.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Contract farming": {
+      "file": "assets/audio/contract-farming.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Cooperative": {
+      "file": "assets/audio/cooperative.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Dragon fruit": {
+      "file": "assets/audio/dragon-fruit.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Economies of scale": {
+      "file": "assets/audio/economies-of-scale.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Farm": {
+      "file": "assets/audio/farm.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Greenhouse": {
+      "file": "assets/audio/greenhouse.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "High-tech agricultural zone": {
+      "file": "assets/audio/high-tech-agricultural-zone.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Homogeneous": {
+      "file": "assets/audio/homogeneous.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Large-scale": {
+      "file": "assets/audio/large-scale.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Lychee": {
+      "file": "assets/audio/lychee.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Market-oriented": {
+      "file": "assets/audio/market-oriented.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Monoculture": {
+      "file": "assets/audio/monoculture.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Smallholder": {
+      "file": "assets/audio/smallholder.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Specialisation": {
+      "file": "assets/audio/specialisation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Storage": {
+      "file": "assets/audio/storage.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Territorial": {
+      "file": "assets/audio/territorial.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Added value": {
+      "file": "assets/audio/added-value.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Capital-intensive": {
+      "file": "assets/audio/capital-intensive.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Competitiveness": {
+      "file": "assets/audio/competitiveness.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Cutting-edge": {
+      "file": "assets/audio/cutting-edge.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Extractive industry": {
+      "file": "assets/audio/extractive-industry.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Green industry": {
+      "file": "assets/audio/green-industry.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "High-tech": {
+      "file": "assets/audio/high-tech.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Industrial structure": {
+      "file": "assets/audio/industrial-structure.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Industrialisation": {
+      "file": "assets/audio/industrialisation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Knowledge economy": {
+      "file": "assets/audio/knowledge-economy.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Labour-intensive": {
+      "file": "assets/audio/labour-intensive.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Localisation": {
+      "file": "assets/audio/localisation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Manufacturing": {
+      "file": "assets/audio/manufacturing.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Modernisation": {
+      "file": "assets/audio/modernisation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Output": {
+      "file": "assets/audio/output.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Processing industry": {
+      "file": "assets/audio/processing-industry.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Productivity": {
+      "file": "assets/audio/productivity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sub-sector": {
+      "file": "assets/audio/sub-sector.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Upgrade": {
+      "file": "assets/audio/upgrade.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Value chain": {
+      "file": "assets/audio/value-chain.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Assembly": {
+      "file": "assets/audio/assembly.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Automation": {
+      "file": "assets/audio/automation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Beverage": {
+      "file": "assets/audio/beverage.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Biotechnology": {
+      "file": "assets/audio/biotechnology.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Cement": {
+      "file": "assets/audio/cement.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Chemical": {
+      "file": "assets/audio/chemical.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Coal": {
+      "file": "assets/audio/coal.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Component": {
+      "file": "assets/audio/component.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Contract manufacturing": {
+      "file": "assets/audio/contract-manufacturing.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Crude oil": {
+      "file": "assets/audio/crude-oil.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Electricity generation": {
+      "file": "assets/audio/electricity-generation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Electronics": {
+      "file": "assets/audio/electronics.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Fabric": {
+      "file": "assets/audio/fabric.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Food processing": {
+      "file": "assets/audio/food-processing.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Footwear": {
+      "file": "assets/audio/footwear.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Fossil fuel": {
+      "file": "assets/audio/fossil-fuel.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Garment": {
+      "file": "assets/audio/garment.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Mining": {
+      "file": "assets/audio/mining.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "National grid": {
+      "file": "assets/audio/national-grid.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Natural gas": {
+      "file": "assets/audio/natural-gas.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Oil field": {
+      "file": "assets/audio/oil-field.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Packaging": {
+      "file": "assets/audio/packaging.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Petrochemical": {
+      "file": "assets/audio/petrochemical.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Power plant": {
+      "file": "assets/audio/power-plant.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Preservation": {
+      "file": "assets/audio/preservation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Raw material": {
+      "file": "assets/audio/raw-material.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Refinery": {
+      "file": "assets/audio/refinery.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Renewable energy": {
+      "file": "assets/audio/renewable-energy.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Semiconductor": {
+      "file": "assets/audio/semiconductor.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Solar power": {
+      "file": "assets/audio/solar-power.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Steel": {
+      "file": "assets/audio/steel.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Textile": {
+      "file": "assets/audio/textile.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Thermal power": {
+      "file": "assets/audio/thermal-power.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Wind power": {
+      "file": "assets/audio/wind-power.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Yarn": {
+      "file": "assets/audio/yarn.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Agglomeration": {
+      "file": "assets/audio/agglomeration.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Customs": {
+      "file": "assets/audio/customs.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Economic zone": {
+      "file": "assets/audio/economic-zone.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Enterprise": {
+      "file": "assets/audio/enterprise.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Export processing zone": {
+      "file": "assets/audio/export-processing-zone.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "High-tech zone": {
+      "file": "assets/audio/high-tech-zone.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Incentive": {
+      "file": "assets/audio/incentive.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Incubate": {
+      "file": "assets/audio/incubate.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Industrial cluster": {
+      "file": "assets/audio/industrial-cluster.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Industrial park": {
+      "file": "assets/audio/industrial-park.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Industrial zone": {
+      "file": "assets/audio/industrial-zone.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Linkage": {
+      "file": "assets/audio/linkage.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Microelectronics": {
+      "file": "assets/audio/microelectronics.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Nucleus": {
+      "file": "assets/audio/nucleus.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Precision engineering": {
+      "file": "assets/audio/precision-engineering.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Research and development": {
+      "file": "assets/audio/research-and-development.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Specialise": {
+      "file": "assets/audio/specialise.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Supporting industry": {
+      "file": "assets/audio/supporting-industry.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Tax holiday": {
+      "file": "assets/audio/tax-holiday.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Technology transfer": {
+      "file": "assets/audio/technology-transfer.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Concentration": {
+      "file": "assets/audio/concentration.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Consumer": {
+      "file": "assets/audio/consumer.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Demand": {
+      "file": "assets/audio/demand.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Digital economy": {
+      "file": "assets/audio/digital-economy.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Digital transformation": {
+      "file": "assets/audio/digital-transformation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Disposable income": {
+      "file": "assets/audio/disposable-income.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Healthcare": {
+      "file": "assets/audio/healthcare.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Income": {
+      "file": "assets/audio/income.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Infrastructure": {
+      "file": "assets/audio/infrastructure.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Innovation": {
+      "file": "assets/audio/innovation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "International integration": {
+      "file": "assets/audio/international-integration.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Investment": {
+      "file": "assets/audio/investment.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Policy": {
+      "file": "assets/audio/policy.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Poverty reduction": {
+      "file": "assets/audio/poverty-reduction.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Purchasing power": {
+      "file": "assets/audio/purchasing-power.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Quality of life": {
+      "file": "assets/audio/quality-of-life.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Service": {
+      "file": "assets/audio/service.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sharing economy": {
+      "file": "assets/audio/sharing-economy.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sustainable development": {
+      "file": "assets/audio/sustainable-development.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Tertiary sector": {
+      "file": "assets/audio/tertiary-sector.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Airline": {
+      "file": "assets/audio/airline.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Aviation": {
+      "file": "assets/audio/aviation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Bandwidth": {
+      "file": "assets/audio/bandwidth.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Broadband": {
+      "file": "assets/audio/broadband.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Capacity": {
+      "file": "assets/audio/capacity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Cargo": {
+      "file": "assets/audio/cargo.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Connectivity": {
+      "file": "assets/audio/connectivity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Container": {
+      "file": "assets/audio/container.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Courier": {
+      "file": "assets/audio/courier.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Cybersecurity": {
+      "file": "assets/audio/cybersecurity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Expressway": {
+      "file": "assets/audio/expressway.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Freight": {
+      "file": "assets/audio/freight.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Gateway": {
+      "file": "assets/audio/gateway.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "High-speed rail": {
+      "file": "assets/audio/high-speed-rail.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Highway": {
+      "file": "assets/audio/highway.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Hub": {
+      "file": "assets/audio/hub.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Inland waterway": {
+      "file": "assets/audio/inland-waterway.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Logistics": {
+      "file": "assets/audio/logistics.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Metro": {
+      "file": "assets/audio/metro.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Multimodal transport": {
+      "file": "assets/audio/multimodal-transport.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Network": {
+      "file": "assets/audio/network.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Parcel": {
+      "file": "assets/audio/parcel.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Passenger": {
+      "file": "assets/audio/passenger.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Pipeline": {
+      "file": "assets/audio/pipeline.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Postal service": {
+      "file": "assets/audio/postal-service.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Railway": {
+      "file": "assets/audio/railway.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Route": {
+      "file": "assets/audio/route.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Satellite": {
+      "file": "assets/audio/satellite.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Seaport": {
+      "file": "assets/audio/seaport.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Submarine cable": {
+      "file": "assets/audio/submarine-cable.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Subscriber": {
+      "file": "assets/audio/subscriber.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Telecommunications": {
+      "file": "assets/audio/telecommunications.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Transport": {
+      "file": "assets/audio/transport.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Accommodation": {
+      "file": "assets/audio/accommodation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Arrival": {
+      "file": "assets/audio/arrival.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Commodity": {
+      "file": "assets/audio/commodity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Community-based tourism": {
+      "file": "assets/audio/community-based-tourism.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Destination": {
+      "file": "assets/audio/destination.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Domestic trade": {
+      "file": "assets/audio/domestic-trade.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "E-commerce": {
+      "file": "assets/audio/e-commerce.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Ecotourism": {
+      "file": "assets/audio/ecotourism.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Export": {
+      "file": "assets/audio/export.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Foreign trade": {
+      "file": "assets/audio/foreign-trade.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Free trade agreement": {
+      "file": "assets/audio/free-trade-agreement.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Heritage": {
+      "file": "assets/audio/heritage.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Hospitality": {
+      "file": "assets/audio/hospitality.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Import": {
+      "file": "assets/audio/import.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Market": {
+      "file": "assets/audio/market.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Package tour": {
+      "file": "assets/audio/package-tour.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Resort": {
+      "file": "assets/audio/resort.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Retail": {
+      "file": "assets/audio/retail.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Revenue": {
+      "file": "assets/audio/revenue.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sightseeing": {
+      "file": "assets/audio/sightseeing.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Supply chain": {
+      "file": "assets/audio/supply-chain.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sustainable tourism": {
+      "file": "assets/audio/sustainable-tourism.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Tariff": {
+      "file": "assets/audio/tariff.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Tourism": {
+      "file": "assets/audio/tourism.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Tourist area": {
+      "file": "assets/audio/tourist-area.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Tourist attraction": {
+      "file": "assets/audio/tourist-attraction.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Trade": {
+      "file": "assets/audio/trade.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Trade balance": {
+      "file": "assets/audio/trade-balance.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Trade deficit": {
+      "file": "assets/audio/trade-deficit.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Trade surplus": {
+      "file": "assets/audio/trade-surplus.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Trading partner": {
+      "file": "assets/audio/trading-partner.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Turnover": {
+      "file": "assets/audio/turnover.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Wholesale": {
+      "file": "assets/audio/wholesale.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Apatite": {
+      "file": "assets/audio/apatite.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Border gate": {
+      "file": "assets/audio/border-gate.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Buffalo": {
+      "file": "assets/audio/buffalo.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Cascade": {
+      "file": "assets/audio/cascade.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Cross-border trade": {
+      "file": "assets/audio/cross-border-trade.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Grassland": {
+      "file": "assets/audio/grassland.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Hydropower": {
+      "file": "assets/audio/hydropower.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Installed capacity": {
+      "file": "assets/audio/installed-capacity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Iron ore": {
+      "file": "assets/audio/iron-ore.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Laterite": {
+      "file": "assets/audio/laterite.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Medicinal herb": {
+      "file": "assets/audio/medicinal-herb.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Midlands": {
+      "file": "assets/audio/midlands.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Mineral deposit": {
+      "file": "assets/audio/mineral-deposit.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "National defence": {
+      "file": "assets/audio/national-defence.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Rare earth": {
+      "file": "assets/audio/rare-earth.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Reservoir": {
+      "file": "assets/audio/reservoir.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Resettlement": {
+      "file": "assets/audio/resettlement.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Shifting cultivation": {
+      "file": "assets/audio/shifting-cultivation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Tea plantation": {
+      "file": "assets/audio/tea-plantation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Terraced field": {
+      "file": "assets/audio/terraced-field.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Alluvial soil": {
+      "file": "assets/audio/alluvial-soil.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Arable land": {
+      "file": "assets/audio/arable-land.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Biosphere reserve": {
+      "file": "assets/audio/biosphere-reserve.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Craft village": {
+      "file": "assets/audio/craft-village.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Dyke": {
+      "file": "assets/audio/dyke.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Financial centre": {
+      "file": "assets/audio/financial-centre.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Flood control": {
+      "file": "assets/audio/flood-control.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Groundwater": {
+      "file": "assets/audio/groundwater.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "High-tech agriculture": {
+      "file": "assets/audio/high-tech-agriculture.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Human resources": {
+      "file": "assets/audio/human-resources.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Intensive farming": {
+      "file": "assets/audio/intensive-farming.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Job creation": {
+      "file": "assets/audio/job-creation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Kaolin": {
+      "file": "assets/audio/kaolin.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Land reclamation": {
+      "file": "assets/audio/land-reclamation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Limestone": {
+      "file": "assets/audio/limestone.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Low-lying": {
+      "file": "assets/audio/low-lying.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Population pressure": {
+      "file": "assets/audio/population-pressure.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Regional linkage": {
+      "file": "assets/audio/regional-linkage.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Ring road": {
+      "file": "assets/audio/ring-road.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Winter crop": {
+      "file": "assets/audio/winter-crop.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Open-pit mining": {
+      "file": "assets/audio/open-pit-mining.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Underground mining": {
+      "file": "assets/audio/underground-mining.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sedimentary basin": {
+      "file": "assets/audio/sedimentary-basin.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Reserves": {
+      "file": "assets/audio/reserves.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Hydroelectric power": {
+      "file": "assets/audio/hydroelectric-power.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "River basin": {
+      "file": "assets/audio/river-basin.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Karst": {
+      "file": "assets/audio/karst.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Alluvial plain": {
+      "file": "assets/audio/alluvial-plain.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Monsoon trough": {
+      "file": "assets/audio/monsoon-trough.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Coastal dune": {
+      "file": "assets/audio/coastal-dune.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Lagoon": {
+      "file": "assets/audio/lagoon.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Salt marsh": {
+      "file": "assets/audio/salt-marsh.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Terracing": {
+      "file": "assets/audio/terracing.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Siltation": {
+      "file": "assets/audio/siltation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Alumina": {
+      "file": "assets/audio/alumina.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Basalt": {
+      "file": "assets/audio/basalt.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Bauxite": {
+      "file": "assets/audio/bauxite.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Brine": {
+      "file": "assets/audio/brine.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Coffee": {
+      "file": "assets/audio/coffee.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Dam": {
+      "file": "assets/audio/dam.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Deep-water port": {
+      "file": "assets/audio/deep-water-port.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Desertification": {
+      "file": "assets/audio/desertification.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Drip irrigation": {
+      "file": "assets/audio/drip-irrigation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Edible bird's nest": {
+      "file": "assets/audio/edible-bird-s-nest.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Fish sauce": {
+      "file": "assets/audio/fish-sauce.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Gong": {
+      "file": "assets/audio/gong.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Grid": {
+      "file": "assets/audio/grid.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Highlands": {
+      "file": "assets/audio/highlands.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Inshore": {
+      "file": "assets/audio/inshore.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Intercropping": {
+      "file": "assets/audio/intercropping.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Latex": {
+      "file": "assets/audio/latex.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Lobster": {
+      "file": "assets/audio/lobster.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Opencast": {
+      "file": "assets/audio/opencast.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Pepper": {
+      "file": "assets/audio/pepper.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Perennial": {
+      "file": "assets/audio/perennial.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Plantation": {
+      "file": "assets/audio/plantation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Plateau": {
+      "file": "assets/audio/plateau.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Salt pan": {
+      "file": "assets/audio/salt-pan.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sand dune": {
+      "file": "assets/audio/sand-dune.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Scarcity": {
+      "file": "assets/audio/scarcity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Scuba diving": {
+      "file": "assets/audio/scuba-diving.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Seaweed": {
+      "file": "assets/audio/seaweed.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Terminal": {
+      "file": "assets/audio/terminal.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Transshipment": {
+      "file": "assets/audio/transshipment.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Trawler": {
+      "file": "assets/audio/trawler.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Tuna": {
+      "file": "assets/audio/tuna.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Turbine": {
+      "file": "assets/audio/turbine.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Wind farm": {
+      "file": "assets/audio/wind-farm.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Border guard": {
+      "file": "assets/audio/border-guard.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Cohesion": {
+      "file": "assets/audio/cohesion.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Consolidate": {
+      "file": "assets/audio/consolidate.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Defence": {
+      "file": "assets/audio/defence.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Deploy": {
+      "file": "assets/audio/deploy.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Deter": {
+      "file": "assets/audio/deter.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Frontier": {
+      "file": "assets/audio/frontier.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Illustrate": {
+      "file": "assets/audio/illustrate.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Implication": {
+      "file": "assets/audio/implication.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Integrate": {
+      "file": "assets/audio/integrate.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Militia": {
+      "file": "assets/audio/militia.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Mobilise": {
+      "file": "assets/audio/mobilise.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Outpost": {
+      "file": "assets/audio/outpost.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Reinforce": {
+      "file": "assets/audio/reinforce.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Safeguard": {
+      "file": "assets/audio/safeguard.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Security": {
+      "file": "assets/audio/security.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Significance": {
+      "file": "assets/audio/significance.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Solidarity": {
+      "file": "assets/audio/solidarity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Stability": {
+      "file": "assets/audio/stability.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Stronghold": {
+      "file": "assets/audio/stronghold.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Threat": {
+      "file": "assets/audio/threat.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Unrest": {
+      "file": "assets/audio/unrest.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Vigilance": {
+      "file": "assets/audio/vigilance.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Acid sulphate soil": {
+      "file": "assets/audio/acid-sulphate-soil.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Adaptation": {
+      "file": "assets/audio/adaptation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Alluvium": {
+      "file": "assets/audio/alluvium.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Brackish water": {
+      "file": "assets/audio/brackish-water.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Canal": {
+      "file": "assets/audio/canal.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Climate change": {
+      "file": "assets/audio/climate-change.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Estuary": {
+      "file": "assets/audio/estuary.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Floating market": {
+      "file": "assets/audio/floating-market.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Floodplain": {
+      "file": "assets/audio/floodplain.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Freshwater": {
+      "file": "assets/audio/freshwater.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Granary": {
+      "file": "assets/audio/granary.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Inundate": {
+      "file": "assets/audio/inundate.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Rational": {
+      "file": "assets/audio/rational.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Reclaim": {
+      "file": "assets/audio/reclaim.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Salinity": {
+      "file": "assets/audio/salinity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Saltwater intrusion": {
+      "file": "assets/audio/saltwater-intrusion.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sea-level rise": {
+      "file": "assets/audio/sea-level-rise.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sluice gate": {
+      "file": "assets/audio/sluice-gate.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Subsidence": {
+      "file": "assets/audio/subsidence.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Upstream": {
+      "file": "assets/audio/upstream.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Coast guard": {
+      "file": "assets/audio/coast-guard.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Coral reef": {
+      "file": "assets/audio/coral-reef.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Drilling rig": {
+      "file": "assets/audio/drilling-rig.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Exploitation": {
+      "file": "assets/audio/exploitation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Fishing ground": {
+      "file": "assets/audio/fishing-ground.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Islet": {
+      "file": "assets/audio/islet.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Jurisdiction": {
+      "file": "assets/audio/jurisdiction.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Marine protected area": {
+      "file": "assets/audio/marine-protected-area.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Maritime": {
+      "file": "assets/audio/maritime.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Navigation": {
+      "file": "assets/audio/navigation.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Offshore": {
+      "file": "assets/audio/offshore.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Oil spill": {
+      "file": "assets/audio/oil-spill.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Patrol": {
+      "file": "assets/audio/patrol.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sea lane": {
+      "file": "assets/audio/sea-lane.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Seabed": {
+      "file": "assets/audio/seabed.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Shipping": {
+      "file": "assets/audio/shipping.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Sovereignty": {
+      "file": "assets/audio/sovereignty.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Strait": {
+      "file": "assets/audio/strait.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Surveillance": {
+      "file": "assets/audio/surveillance.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Territorial integrity": {
+      "file": "assets/audio/territorial-integrity.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Territorial sea": {
+      "file": "assets/audio/territorial-sea.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    },
+    "Tidal": {
+      "file": "assets/audio/tidal.mp3",
+      "source": "tts",
+      "tts": {
+        "engine": "Microsoft Azure Speech via edge-tts",
+        "voice": "en-GB-SoniaNeural",
+        "rate": "-10%"
+      }
+    }
+  }
+}
